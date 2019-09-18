@@ -103,4 +103,45 @@ gcloud sql instances patch $(DATABASE) --authorized-networks=[$(PUBLIC-IP)/32]
 gcloud sql instances describe $(DATABASE)
 ```
 
+### 10: `make db-private-ip`
+
+This command retrieves the private ip address of the database. This is needed to configure the deployment of the services.
+
+```
+# IMPORTANT Make sure you run this command and get the Private IP Address
+gcloud sql instances describe $(DATABASE)
+```
+
 ### 10: `make services`
+
+This command deploys the containers into a single POD and runs them across the two nodes.
+
+You must edit the first line and add the private IP retrieved by the last command.
+
+```
+# Capture private IP from the command above
+kubectl create -f gke-deploy-sales-api.yaml --PROJECT=$(PROJECT) --PRIVATE_IP=REPLACE_FROM_ABOVE
+kubectl expose -f gke-expose-sales-api.yaml --type=LoadBalancer
+```
+
+### 11: Validate Deployment
+
+You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. The admin tool has been added to the sales-api container to run the seed command.
+
+Get information about the pod. You need the pod name.
+```
+kubectl get pods
+```
+
+With the pod name, replace that and run this command to get a shell inside the sales-api container.
+
+```
+kubectl exec -it <POD NAME> --container sales-api  -- /bin/sh
+```
+
+Now run the `migrate` command to structure the database and `seed` to populate it with data.
+```
+./admin --db-disable-tls=1 migrate
+./admin --db-disable-tls=1 seed
+```
+
