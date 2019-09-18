@@ -52,7 +52,7 @@ gcloud config set compute/zone $(ZONE)
 gcloud auth configure-docker
 ```
 
-### 05: `make project`
+### 05: Optional - `make project`
 
 This only has to be executed one time. This will create the initial project in the GCP environment. The environmental variable `$(ACCOUNT_ID)` is not set in the `makefile` for security reasons. It is recommended that you run that command directly on the command line. Follow any directions for setting up billing with the project.
 
@@ -64,7 +64,7 @@ gcloud services enable container.googleapis.com
 
 ### 06: `make cluster`
 
-This command creates a cluster in the project which will contain two `Nodes`. Within each `Node`, we will run a `Pod` that contains the services we are building and managing in this project.
+This command creates a cluster in the project which will contain two `Nodes`. Within each `Node`, we will eventually run a `Pod` that contains the services we are building and managing in this project.
 
 A [Node](https://kubernetes.io/docs/concepts/architecture/nodes/) is a worker machine in Kubernetes. A `Node` may be a VM or physical machine, depending on the cluster. Each `Node` contains the services necessary to run `Pods` and is managed by the master components.
 
@@ -74,3 +74,32 @@ A [Pod](https://kubernetes.io/docs/concepts/workloads/pods/) is a group of one o
 gcloud container clusters create $(CLUSTER) --enable-ip-alias --num-nodes=2 --machine-type=n1-standard-2
 gcloud compute instances list
 ```
+
+### 07: `make upload`
+
+This command uploads the two service containers we build into the Google Container Registery (GCR). It's from the GCR that we reference the containers you want to run in the `Pod`.
+
+```
+docker push gcr.io/$(PROJECT)/sales-api-amd64:1.0
+docker push gcr.io/$(PROJECT)/metrics-amd64:1.0
+```
+
+### 08: `make database`
+
+This command creates a Postgres database in GCP. It is a bare-bones database using the default network setup. This is important because eventually you need the `Pod` to connect to this database using a private ip address over the default network. There is no public ip address assigned at this time. You can enter the GCP console for this database and whitelist your public IP address for outside access or use step 09. It's important this database and the cluster exist in the same zone.
+
+```
+gcloud beta sql instances create $(DATABASE) --database-version=POSTGRES_9_6 --no-backup --tier=db-f1-micro --zone=$(ZONE) --no-assign-ip --network=default
+gcloud sql instances describe $(DATABASE)
+```
+
+### 09: Optional - `make db-assign-ip`
+
+This command is not needed. This command will white-list your public IP address on the databse.
+
+```
+gcloud sql instances patch $(DATABASE) --authorized-networks=[$(PUBLIC-IP)/32]
+gcloud sql instances describe $(DATABASE)
+```
+
+### 10: `make services`
