@@ -124,7 +124,7 @@ kubectl create -f gke-deploy-sales-api.yaml --PROJECT=$(PROJECT) --PRIVATE_IP=RE
 kubectl expose -f gke-expose-sales-api.yaml --type=LoadBalancer
 ```
 
-### 11: Validate Deployment
+### 11: Configure Database
 
 You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. The admin tool has been added to the sales-api container to run the seed command.
 
@@ -143,5 +143,33 @@ Now run the `migrate` command to structure the database and `seed` to populate i
 ```
 ./admin --db-disable-tls=1 migrate
 ./admin --db-disable-tls=1 seed
+```
+
+### 12: Authenticated Requests
+
+Before any requests can be sent you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
+
+Get the public ip address assigned to the sales-api.
+
+```
+kubectl get services sales-api
+```
+
+Replace the public ip address inside this command and execute the token endpoint.
+
+```
+$ curl --user "admin@example.com:gophers" http://sales_api_public_ip:3000/v1/users/token
+```
+
+I suggest putting the resulting token in an environment variable like `$TOKEN`.
+
+```
+$ export TOKEN="COPY TOKEN STRING FROM LAST CALL"
+```
+
+To make authenticated requests put the token in the `Authorization` header with the `Bearer ` prefix.
+
+```
+$ curl -H "Authorization: Bearer ${TOKEN}" http://sales_api_public_ip:3000/v1/users
 ```
 
