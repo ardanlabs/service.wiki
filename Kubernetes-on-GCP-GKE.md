@@ -29,8 +29,9 @@ There are a set of variables you can keep or change depending on how you want to
 ```
 # The name of the GCP project. You will not be deleting this project but
 # reusing it. It takes over a month for GCP to purge a project name. Pick a
-# name that you want for a long time.
-PROJECT = ardan-starter-kit
+# name that you want for a long time. The containers will use this name
+# as well. This is exported so the Docker Compose file can use this variable as well.
+export PROJECT = ardan-starter-kit
 
 # The name of the cluster in GKE that all services are deployed under.
 CLUSTER = ardan-starter-cluster
