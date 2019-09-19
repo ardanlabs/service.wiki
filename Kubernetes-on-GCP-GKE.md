@@ -158,18 +158,18 @@ kubectl get services sales-api
 Replace the public ip address inside this command and execute the token endpoint.
 
 ```
-$ curl --user "admin@example.com:gophers" http://sales_api_public_ip:3000/v1/users/token
+curl --user "admin@example.com:gophers" http://<PUBLIC_IP_SALES_API>:3000/v1/users/token
 ```
 
 I suggest putting the resulting token in an environment variable like `$TOKEN`.
 
 ```
-$ export TOKEN="COPY TOKEN STRING FROM LAST CALL"
+export TOKEN="COPY TOKEN STRING FROM LAST CALL"
 ```
 
 To make authenticated requests put the token in the `Authorization` header with the `Bearer ` prefix.
 
 ```
-$ curl -H "Authorization: Bearer ${TOKEN}" http://sales_api_public_ip:3000/v1/users
+curl -H "Authorization: Bearer ${TOKEN}" http://sales_api_public_ip:3000/v1/users
 ```
 
