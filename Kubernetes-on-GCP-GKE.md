@@ -41,9 +41,6 @@ DATABASE = ardan-starter-db
 
 # The zone you want to run your Database and GKE cluster in.
 ZONE = us-central1-b
-
-# The private IP address of the database. This needs to be set once the DB is created.
-export PRIVATE_DB_IP = TBD
 ```
 
 ### 04: `make config`
@@ -112,7 +109,6 @@ This command retrieves the private ip address of the database. This is needed to
 
 ```
 # IMPORTANT: Make sure you run this command and get the private IP of the DB.
-# Use this information to set the PRIVATE_DB_IP variable above.
 gcloud sql instances describe $(DATABASE)
 ```
 
@@ -123,7 +119,7 @@ This command deploys the containers into a single POD and runs them across the t
 You must edit the first line and add the private IP retrieved by the last command.
 
 ```
-# Don't forget to set the PRIVATE_DB_IP variable above.
+# These scripts needs to be edited for the PROJECT and PRIVATE_DB_IP markers before running.
 kubectl create -f gke-deploy-sales-api.yaml
 kubectl expose -f gke-expose-sales-api.yaml --type=LoadBalancer
 ```
