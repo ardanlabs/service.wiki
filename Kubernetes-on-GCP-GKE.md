@@ -149,16 +149,17 @@ Now run the `migrate` command to structure the database and `seed` to populate i
 
 Before any requests can be sent you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
-Get the public ip address assigned to the sales-api.
+Get the public ip address assigned to the sales-api. Then set the environmental variable.
 
 ```
 kubectl get services sales-api
+export SALES_API_PUBLIC_IP="COPY IP"
 ```
 
 Replace the public ip address inside this command and execute the token endpoint.
 
 ```
-curl --user "admin@example.com:gophers" http://<PUBLIC_IP_SALES_API>:3000/v1/users/token
+curl --user "admin@example.com:gophers" http://$SALES_API_PUBLIC_IP:3000/v1/users/token
 ```
 
 I suggest putting the resulting token in an environment variable like `$TOKEN`.
@@ -170,6 +171,6 @@ export TOKEN="COPY TOKEN STRING FROM LAST CALL"
 To make authenticated requests put the token in the `Authorization` header with the `Bearer ` prefix.
 
 ```
-curl -H "Authorization: Bearer ${TOKEN}" http://<PUBLIC_IP_SALES_API>:3000/v1/users
+curl -H "Authorization: Bearer ${TOKEN}" http://$SALES_API_PUBLIC_IP:3000/v1/users
 ```
 
