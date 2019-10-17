@@ -6,6 +6,8 @@ This projects has been configured to run in a Kubernetes (k8s) environment. A de
 
 The `makefile` contains a series of commands that will streamline the installation, configuration and deployment of these services in GCP/GKE. The following is the workflow that must be taken.
 
+You will need to navigate to the `k8s/gcp` folder to run these commands.
+
 ### 01: GKE Installation
 
 Install the Google Cloud SDK. This contains the gcloud client needed to perform some operations.
