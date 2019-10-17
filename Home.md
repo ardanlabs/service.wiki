@@ -29,6 +29,7 @@ This project contains the following features:
 * Serverless deployments.
 * CLI with boilerplate templates to reduce repetitive copy/pasting.
 * Integration with CircleCI for enterprise-level CI/CD.
+* GCP/GKE and Local Kind support for Kubernetes.
 
 ## Business Problem
 
