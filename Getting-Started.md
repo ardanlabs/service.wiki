@@ -7,7 +7,7 @@ This project contains two services and uses 3rd party services such as MongoDB a
 You can use the traditional `go get` command to download this project into your configured [GOPATH](https://www.ardanlabs.com/blog/2016/05/installing-go-and-your-workspace.html). For this to work, Go Modules needs to be turned off. Your other options is to use the clone command of your VCS tooling and clone the project anywhere on disk.
 
 ```
-$ GO111MODULE=off go get -d gitHub.com/ardanlabs/service
+$ GO111MODULE=off go get -d github.com/ardanlabs/service
 ```
 
 ## Installing Docker
