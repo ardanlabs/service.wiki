@@ -10,7 +10,7 @@ To learn more about `go get` with Module support, read this [link](https://githu
 
 ## Updating Dependencies
 
-Using the `go mod tidy` command will keep your dependencies up to date. It is recommended this is done on a reasonable cadence. There are lots if way to target specific dependencies to update as well.
+Using the `go mod tidy` and `go mod vendor` commands will keep your dependencies up to date. It is recommended this is done on a reasonable cadence. There are lots if way to target specific dependencies to update as well.
 
 [Modules Wiki](https://github.com/golang/go/wiki/Modules)
 
