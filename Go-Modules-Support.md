@@ -18,5 +18,5 @@ To quickly update all the dependencies, run these commands.
 
 ```
 $ cd $GOPATH/src/github.com/ardanlabs/service
-$ go mod tidy
+$ make deps-upgrade
 ```
