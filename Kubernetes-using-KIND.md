@@ -44,7 +44,21 @@ kubectl create -f deploy-postgres.yaml
 kubectl create -f deploy-sales-api.yaml
 ```
 
-### 05: Configure Database
+### 05: Logs
+
+If you want to see the logs from the sales-api.
+
+Get information about the pod. You need the pod name.
+```
+kubectl get pods
+```
+
+With the pod name, replace that and run this command to see the logs.
+```
+kubectl logs -f <POD NAME> sales-api
+```
+
+### 06: Configure Database
 
 You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. The admin tool has been added to the sales-api container to run the seed command.
 
@@ -65,7 +79,7 @@ Now run the `migrate` command to structure the database and `seed` to populate i
 ./admin --db-disable-tls=1 seed
 ```
 
-### 06: Authenticated Requests
+### 07: Authenticated Requests
 
 Before any requests can be sent you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
