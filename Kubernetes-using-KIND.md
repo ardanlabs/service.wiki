@@ -99,3 +99,18 @@ To make authenticated requests put the token in the `Authorization` header with 
 curl -H "Authorization: Bearer ${TOKEN}" http://0.0.0.0:3000/v1/users
 ```
 
+### 08: Place Load
+
+If you want to place a little load on the service you can use hey.
+
+```
+hey -H "Authorization: Bearer ${TOKEN}" -c 100 -n 10000 http://0.0.0.0:3000/v1/users
+```
+
+### 09: View Traces
+
+If you want to see a few of the traces generated.
+
+```
+http://localhost:9411/zipkin/
+```
