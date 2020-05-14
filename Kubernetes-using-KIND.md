@@ -18,7 +18,7 @@ Install the K8s kubectl client.
  
 https://kubernetes.io/docs/tasks/tools/install-kubectl/
 
-### 02: `make up`
+### 02: make up
 
 This command will start the cluster via Docker. It assigned the name `ardan-starter-cluster` to the cluster and configures the cluster is run a single Node for simplicity. It also opens all ports for easy development access.
 
@@ -26,7 +26,7 @@ This command will start the cluster via Docker. It assigned the name `ardan-star
 kind create cluster --name ardan-starter-cluster --config kind-config.yaml
 ```
 
-### 03: `make load`
+### 03: make load
 
 This command loads the `sales-api` and `meterics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registery.
 
@@ -35,7 +35,7 @@ kind load docker-image gcr.io/ardan-starter-kit/sales-api-amd64:1.0 --name ardan
 kind load docker-image gcr.io/ardan-starter-kit/metrics-amd64:1.0 --name ardan-starter-cluster
 ```
 
-### 04: `make services`
+### 04: make services
 
 This command deploys two PODS into the single node. One POD is for the Postgres database. The second contains the `sales-api`, `metrics` and `zipkin` services.
 
