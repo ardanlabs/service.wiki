@@ -10,6 +10,16 @@ You can use the traditional `go get` command to download this project into your 
 $ GO111MODULE=off go get -d github.com/ardanlabs/service
 ```
 
+The recommended option is to use the git clone command and clone the project anywhere on disk.
+
+```
+$ cd $HOME
+$ mkdir code
+$ cd code
+$ git clone https://github.com/ardanlabs/service
+$ cd service
+```
+
 ## Installing Docker
 
 Once the project is cloned, it is important to validate the installation. This project requires the use of Docker since images are created and run in a Docker-Compose environment.
@@ -23,7 +33,7 @@ If you are having problems installing docker reach out or jump on [Gopher Slack]
 With Docker installed, navigate to the root of the project and run the test suite.
 
 ```
-$ cd $GOPATH/src/github.com/ardanlabs/service
+$ cd $HOME/code/service
 $ make test
 ```
 
@@ -38,50 +48,41 @@ A `makefile` has also been provide to allow building, running and testing the so
 Navigate to the root of the project and use the `makefile` to build all of the services.
 
 ```
-$ cd $GOPATH/src/github.com/ardanlabs/service
+$ cd $HOME/code/service
 $ make all
 ```
 
-### Running the project
+### Running The Project
 
-Navigate to the root of the project and use the `makefile` to run all of the services.
+The `make run` command will leverage Docker Compose to run all the services, including the 3rd party services. The first time you run this command, Docker will download the required images for the 3rd party services. The command will also create a schema in the database and seed the database with test data. 
 
 ```
-$ cd $GOPATH/src/github.com/ardanlabs/service
-$ make up
+$ make run
 ```
-
-The `make up` command will leverage Docker Compose to run all the services, including the 3rd party services. The first time you run this command, Docker will download the required images for the 3rd party services.
-
-Default configuration is set for the developer environment which should be valid for most systems. Use the `docker-compose.yaml` file to configure the services differently if necessary. 
 
 Contact Bill Kennedy at bill@ardanlabs.com if you are having issues getting the project running.
 
-### Stopping the project
+### Stopping The Project
 
-You can hit <ctrl>C in the terminal window running `make up`. Once that shutdown sequence is complete, it is important to run the `make down` command.
+The `make down` command will shutdown the running Docker Compose environment.
 
 ```
-$ <ctrl>C
 $ make down
 ```
 
-Running `make down` will properly stop and terminate the Docker Compose session.
+### Seeing The Logs
+
+The `make logs` command will tail the logs from the running Docker Compose environment.
+
+```
+$ make logs
+```
+
+This requires that `make up` has been run already.
 
 ## Making Requests
 
 Once the project is running, you will want to hit the `sales-api` endpoints. The following is required in order to have success web API access.
-
-### Seeding The Database
-
-To do anything the database needs to be defined and seeded with data. This will also create the initial user.
-
-```
-$ cd $GOPATH/src/github.com/ardanlabs/service
-$ make seed
-```
-
-This will create a user with email `admin@example.com` and password `gophers`.
 
 ### Authenticating
 
