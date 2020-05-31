@@ -71,7 +71,7 @@ gcloud beta billing projects link $(PROJECT) --billing-account=$(ACCOUNT_ID)
 gcloud services enable container.googleapis.com
 ```
 
-### 06: `make cluster`
+### `make cluster`
 
 This command creates a cluster in the project which will contain two `Nodes`. Within each `Node`, we will eventually run a `Pod` that contains the services we are building and managing in this project.
 
@@ -119,7 +119,7 @@ gcloud sql instances patch $(DATABASE) --authorized-networks=[$(PUBLIC-IP)/32]
 gcloud sql instances describe $(DATABASE)
 ```
 
-### 10: `make db-private-ip`
+### `make db-private-ip`
 
 This command retrieves the private ip address of the database. This is needed to configure the deployment of the services.
 
@@ -130,7 +130,7 @@ $ make db-private-ip
 gcloud sql instances describe $(DATABASE)
 ```
 
-### 10: `make services`
+### `make services`
 
 This command deploys the containers into a single POD and runs them across the two nodes.
 
