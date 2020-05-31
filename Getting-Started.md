@@ -1,6 +1,8 @@
 ## Requirements
 
-This project contains two services and uses 3rd party services such as MongoDB and Zipkin. Docker is required to run this software on your local machine.
+This project contains two services and uses 3rd party services such as MongoDB and Zipkin. [Docker](https://docs.docker.com/get-docker/) is required to run this software on your local machine.
+
+This project uses [Staticcheck](https://staticcheck.io/docs) as the linter for code correctness and Go idioms. Running tests will require the use of Staticcheck.
 
 ## Downloading The Project
 
