@@ -144,7 +144,7 @@ kubectl create -f gke-deploy-sales-api.yaml
 kubectl expose -f gke-expose-sales-api.yaml --type=LoadBalancer
 ```
 
-### Configure Database
+## Configure Database
 
 You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. The admin tool has been added to the sales-api container to run the seed command.
 
@@ -167,7 +167,7 @@ Now run the `migrate` command to structure the database and `seed` to populate i
 ./admin --db-disable-tls=1 seed
 ```
 
-### Authenticated Requests
+## Authenticated Requests
 
 Before any requests can be sent you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
