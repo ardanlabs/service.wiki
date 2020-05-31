@@ -1,6 +1,6 @@
 * [Home](https://github.com/ardanlabs/service/wiki/home)
-* Requirements
-	* [Getting Started](https://github.com/ardanlabs/service/wiki/getting-started)
+* Getting Started
+	* [Requirements](https://github.com/ardanlabs/service/wiki/requirements)
 * Running The Project
 	* [Docker Compose](https://github.com/ardanlabs/service/wiki/running-compose)
 	* [Locally](https://github.com/ardanlabs/service/wiki/running-locally)
