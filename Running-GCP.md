@@ -59,7 +59,7 @@ gcloud config set compute/zone $(ZONE)
 gcloud auth configure-docker
 ```
 
-### Optional - `make project`
+### `make project` (Optional)
 
 This command only has to be executed one time. This will create the initial project in the GCP environment. The environmental variable `$(ACCOUNT_ID)` is not set in the `makefile` for security reasons. It is recommended that you run that command directly on the command line. Follow any directions for setting up billing with the project.
 
@@ -108,7 +108,7 @@ gcloud beta sql instances create $(DATABASE) --database-version=POSTGRES_9_6 --n
 gcloud sql instances describe $(DATABASE)
 ```
 
-### 09: Optional - `make db-assign-ip`
+### `make db-assign-ip` (Optional)
 
 This command is not needed. This command will white-list your public IP address on the databse.
 
