@@ -54,7 +54,7 @@ $ make logs
 docker-compose logs -f
 ```
 
-### Authenticated Requests
+## Authenticated Requests
 
 Before any requests can be made you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
