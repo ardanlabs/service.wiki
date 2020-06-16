@@ -31,7 +31,7 @@ $ make up
 $ make seed
 
 docker-compose up --detach --remove-orphans
-go run ./cmd/sales-admin/main.go --db-disable-tls=1 seed
+go run ./app/sales-admin/main.go --db-disable-tls=1 seed
 ```
 
 ### `make down`
