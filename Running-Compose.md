@@ -31,6 +31,7 @@ $ make up
 $ make seed
 
 docker-compose up --detach --remove-orphans
+go run app/sales-admin/main.go --db-disable-tls=1 migrate
 go run ./app/sales-admin/main.go --db-disable-tls=1 seed
 ```
 
