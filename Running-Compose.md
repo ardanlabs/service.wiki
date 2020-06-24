@@ -30,9 +30,9 @@ That is equivalent to running.
 $ make up
 $ make seed
 
-docker-compose up --detach --remove-orphans
+docker-compose -f z/compose/docker-compose.yaml up --detach --remove-orphans
 go run app/sales-admin/main.go --db-disable-tls=1 migrate
-go run ./app/sales-admin/main.go --db-disable-tls=1 seed
+go run app/sales-admin/main.go --db-disable-tls=1 seed
 ```
 
 ### `make down`
@@ -42,7 +42,7 @@ This command will shutdown the running Docker Compose environment.
 ```
 $ make down
 
-docker-compose down --remove-orphans
+docker-compose -f z/compose/docker-compose.yaml down --remove-orphans
 ```
 
 ### `make logs`
@@ -52,7 +52,7 @@ This command will tail the logs from the running Docker Compose environment.
 ```
 $ make logs
 
-docker-compose logs -f
+docker-compose -f z/compose/docker-compose.yaml logs -f
 ```
 
 ## Authenticated Requests
