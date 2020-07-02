@@ -53,12 +53,55 @@ kustomize build z/k8s/dev | kubectl apply -f -
 
 ### `make kind-logs`
 
-If you want to see the logs from the `sales-api` you need to get information about the pods. You will need to use the `kubectl` command to see the pod names.
+This command shows the logs from the services running inside the `sales-api` containter. This will show the current and maintain the watch.
 
 ```
 $ make kind-logs
 
 kubectl logs -lapp=sales-api --all-containers=true -f
+```
+
+### `make kind-status`
+
+The command provides status information about the cluster. It is useful when loading new instances of the serivces.
+
+```
+$ make kind-status
+
+kubectl get nodes
+kubectl get pods --watch
+```
+
+### `make kind-status-full`
+
+The command provides detailed information about the services running inside the sales-api pod. Useful for debugging loading issues.
+
+```
+$ make kind-status-full
+
+kubectl describe pod -lapp=sales-api
+```
+
+### `make kind-sales`
+
+This command provides a mechanism for building, loading and updating code changes from the `sales-api` service inside the running k8s environment.
+```
+$ make kind-sales
+
+-- Builds new docker image for the `sales-api`
+kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
+kubectl delete pods -lapp=sales-api
+```
+
+### `make kind-metrics`
+
+This command provides a mechanism for building, loading and updating code changes from the `metrics` service inside the running k8s environment.
+```
+$ make kind-metrics
+
+-- Builds new docker image for the `metrics`
+kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
+kubectl delete pods -lapp=sales-api
 ```
 
 ### Seed Database
@@ -68,13 +111,9 @@ You are now ready to test if the system is operational. You must seed the databa
 Get information about the pod. You need the pod name.
 
 ```
-$ kubectl get pods
-```
+$ make kind-shell
 
-With the pod name, replace that and run this command to get a shell inside the sales-api container.
-
-```
-$ kubectl exec -it <POD NAME> --container sales-api  -- /bin/sh
+kubectl exec -it $(POD_NAME) --container app -- /bin/sh
 ```
 
 Now run the `migrate` command to structure the database and `seed` to populate it with data.
