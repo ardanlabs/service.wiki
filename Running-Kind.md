@@ -30,6 +30,16 @@ $ make kind-up
 kind create cluster --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
 ```
 
+### `make kind-down`
+
+This command will delete the KIND cluster and everything inside of it.
+
+```
+$ make kind-down
+
+kind delete cluster --name ardan-starter-cluster
+```
+
 ### `make kind-load`
 
 This command loads the `sales-api` and `meterics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registery.
