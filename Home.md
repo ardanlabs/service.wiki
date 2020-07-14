@@ -32,4 +32,4 @@ This project contains the following features:
 
 ## Business Problem
 
-This project is solving the problem of providing a backend for a sales-api that supports someone running a multi-family garage sale. Authenticated users can maintain a list of products for sale. These products can be retrieved as well.
+The service project is solving the problem of providing a backend for a sales-api that supports the running of a multi-family garage sale. Authenticated users can manage users, products and sales.
