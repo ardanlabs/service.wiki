@@ -22,7 +22,7 @@ $ make all
 
 ### `make kind-up`
 
-This command will start the cluster via Docker. It assigns the name `ardan-starter-cluster` to the cluster and configures the cluster is run a single Node for simplicity. It also opens all ports for easy development access.
+This command will start the cluster via Docker. It assigns the name `ardan-starter-cluster` to the cluster and configures the cluster to run as a single Node for simplicity. It also opens all ports for easy development access.
 
 ```
 $ make kind-up
@@ -42,7 +42,7 @@ kind delete cluster --name ardan-starter-cluster
 
 ### `make kind-load`
 
-This command loads the `sales-api` and `meterics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registery.
+This command loads the `sales-api` and `metrics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registry.
 
 ```
 $ make kind-load
@@ -53,7 +53,7 @@ kind load docker-image gcr.io/ardan-starter-kit/metrics-amd64:1.0 --name ardan-s
 
 ### `make kind-services`
 
-This command deploys two PODS into the single node. One POD is for the Postgres database and the second contains the `sales-api`, `metrics` and `zipkin` services.
+This command deploys two PODS into the cluster. One POD is for the Postgres database and the second POD contains the `sales-api`, `metrics` and `zipkin` services.
 
 ```
 $ make kind-services
@@ -63,7 +63,7 @@ kustomize build z/k8s/dev | kubectl apply -f -
 
 ### `make kind-logs`
 
-This command shows the logs from the services running inside the `sales-api` containter. This will show the current and maintain the watch.
+This command shows the logs from the services running inside the `sales-api` POD. This will show the current logs and maintain the watch.
 
 ```
 $ make kind-logs
