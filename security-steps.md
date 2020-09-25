@@ -48,7 +48,7 @@ To generate your own set of private and public key files, use the `keygen` comma
 
 ```
 $ cd $HOME/code/service/cmd/sales-admin
-$ go run main.go keygen
+$ go run main.go genkey
 
 OUTPUT:
 private and public key files generated
