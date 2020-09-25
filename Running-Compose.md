@@ -60,7 +60,7 @@ docker-compose -f z/compose/docker-compose.yaml logs -f
 Before any requests can be made you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
 ```
-$ curl --user "admin@example.com:gophers" http://localhost:3000/v1/users/token
+$ curl --user "admin@example.com:gophers" http://localhost:3000/v1/users/token/54bb2165-71e1-41a6-af3e-7da4a0e1e2c1
 ```
 
 I suggest putting the resulting token in an environment variable like `$TOKEN`.
