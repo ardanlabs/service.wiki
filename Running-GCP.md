@@ -181,7 +181,7 @@ export SALES_API_PUBLIC_IP="COPY IP"
 Replace the public ip address inside this command and execute the token endpoint.
 
 ```
-curl --user "admin@example.com:gophers" http://$SALES_API_PUBLIC_IP:3000/v1/users/token
+curl --user "admin@example.com:gophers" http://$SALES_API_PUBLIC_IP:3000/v1/users/token/54bb2165-71e1-41a6-af3e-7da4a0e1e2c1
 ```
 
 I suggest putting the resulting token in an environment variable like `$TOKEN`.
