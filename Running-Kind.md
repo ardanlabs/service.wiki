@@ -150,7 +150,7 @@ $ export TOKEN="COPY TOKEN STRING FROM LAST CALL"
 To make authenticated requests put the token in the `Authorization` header with the `Bearer ` prefix.
 
 ```
-$ curl -H "Authorization: Bearer ${TOKEN}" http://0.0.0.0:3000/v1/users
+$ curl -H "Authorization: Bearer ${TOKEN}" http://0.0.0.0:3000/v1/users/1/2
 ```
 
 ### Run Load
@@ -158,7 +158,7 @@ $ curl -H "Authorization: Bearer ${TOKEN}" http://0.0.0.0:3000/v1/users
 If you want to run a little load on the service you can use `hey`.
 
 ```
-$ hey -H "Authorization: Bearer ${TOKEN}" -c 100 -n 10000 http://0.0.0.0:3000/v1/users
+$ hey -H "Authorization: Bearer ${TOKEN}" -c 100 -n 10000 http://0.0.0.0:3000/v1/users/1/2
 ```
 
 ### 09: View Traces
