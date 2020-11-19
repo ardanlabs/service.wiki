@@ -92,11 +92,11 @@ $ make kind-status-full
 kubectl describe pod -lapp=sales-api
 ```
 
-### `make kind-sales`
+### `make kind-update`
 
 This command provides a mechanism for building, loading and updating code changes from the `sales-api` service inside the running k8s environment.
 ```
-$ make kind-sales
+$ make kind-update
 
 -- Builds new docker image for the `sales-api`
 kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
