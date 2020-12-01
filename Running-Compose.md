@@ -1,6 +1,6 @@
 ## Makefile
 
-A `makefile` has been provide to allow for the building, running, and testing the project. It is accessible from the root of the project.
+A `makefile` has been provided to allow for building, running, and testing the project. It is accessible from the root of the project.
 
 ```
 $ cd $HOME/code/service
