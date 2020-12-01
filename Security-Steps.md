@@ -2,11 +2,11 @@
 
 The project has a `private.pem` and `public.pem` file to allow the project to work out of the box with security. Please don't use these keys for your production system. The project has support for generating new private and public key files.
 
-The project also has a bare minimum user system for creating users and generating JSON Web Tokens (JWTs). This document will walk you through the entire process of apply authentication and authorization to the project. All the support for security will be found in the `Sales-Admin` application.
+The project also has a bare minimum user system for creating users and generating JSON Web Tokens (JWTs). This document will walk you through the entire process of applying authentication and authorization to the project. All the support for security will be found in the `Sales-Admin` application.
 
 ## Routes
 
-Security is apply to routes in the `Sales-Api` application. This is done through the use of middleware.
+Security is applied to routes in the `Sales-Api` application. This is done through the use of middleware.
 
 ```
 app.Handle(http.MethodPost, "/v1/users", u.create, mid.Authenticate(authenticator), mid.HasRole(auth.RoleAdmin))
