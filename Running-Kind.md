@@ -73,7 +73,7 @@ kubectl logs -lapp=sales-api --all-containers=true -f
 
 ### `make kind-status`
 
-The command provides status information about the cluster. It is useful when loading new instances of the serivces.
+The command provides status information about the cluster. It is useful when loading new instances of the services.
 
 ```
 $ make kind-status
@@ -116,7 +116,7 @@ kubectl delete pods -lapp=sales-api
 
 ### Seed Database
 
-You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. Since the databsae port is not exposed, the admin tool has been added to the sales-api container to run the seed command.
+You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. Since the database port is not exposed, the admin tool has been added to the sales-api container to run the seed command.
 
 Get information about the pod. You need the pod name.
 
