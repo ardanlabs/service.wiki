@@ -45,14 +45,6 @@ We introduce a HTTP router for handling the application request traffic. Introdu
 - Basic Structure Of A HTTP Router
 - Build Out The Readiness Handler  
 
-### Web Framework
-We build out our own router by extending an existing one. This gives us a framework for injecting business logic in the processing of requests.
-
-- Custom Router
-- Custom Handler Function
-- Middleware  
-- Sending Responses  
-
 ### Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
@@ -61,6 +53,14 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
 - Building Service Image  
 - Basic K8s Configuration
 - Start, Stop, And Update Running Service
+
+### Web Framework
+We build out our own router by extending an existing one. This gives us a framework for injecting business logic in the processing of requests.
+
+- Custom Router
+- Custom Handler Function
+- Middleware  
+- Sending Responses  
 
 ### Middleware
 We add middleware functions for business level logic that needs to be injected in the processing of requests.
