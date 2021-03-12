@@ -14,14 +14,14 @@ This branch represents the code that is explained. I will be going back into the
 
 ## Ultimate Service 2.1 Course Curriculum
 
-### Introduction
+### 1.0 - Introduction
 Introduction to the class and all the engineering things that you will learn.
 
 - Design Philosophy
 - Basic Guidelines
 - What To Expect
 
-### Modules
+### 2.0 - Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as it related to modules.
 
 - Module Ecosystem and Workflow  
@@ -30,7 +30,7 @@ A walkthrough of how the module ecosystem works. We talk about the engineering d
 - MVS Algorithm  
 - Privacy and Durability
 
-### Project Setup
+### 3.0 - Project Setup
 We begin coding the service and focus on the things you need engineering answers for before you begin. We end with a service that can start and shutdown properly.
 
 - Introduction  
@@ -39,13 +39,13 @@ We begin coding the service and focus on the things you need engineering answers
 - Debugging / Metrics  
 - Shutdown Signaling  
 
-### HTTP Routing Basics
+### 4.0 - HTTP Routing Basics
 We introduce a HTTP router for handling the application request traffic. Introduce the concepts and program the use of a router into the project.
 
 - Basic Structure Of A HTTP Router
 - Build Out The Readiness Handler  
 
-### Kubernetes
+### 5.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
 - Tooling Installation  
@@ -54,7 +54,7 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
 - Basic K8s Configuration
 - Start, Stop, And Update Running Service
 
-### Web Framework
+### 6.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic in the processing of requests.
 
 - Custom Router
@@ -62,8 +62,8 @@ We build out our own router by extending an existing one. This gives us a framew
 - Middleware  
 - Sending Responses  
 
-### Middleware
-We add middleware functions for business level logic that needs to be injected in the processing of requests.
+### 7.0 - Middleware
+We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
 - Logging  
 - Error Handling  
@@ -73,7 +73,7 @@ We add middleware functions for business level logic that needs to be injected i
 - Panic Handling  
 - Metrics  
 
-### Authentication / Authorization
+### 8.0 - Authentication / Authorization
 We gain an understandign of how JWT's work and their shortcomings. Then we integration authentication and authorization support into the project.
 
 - Understanding JWT  
@@ -83,7 +83,7 @@ We gain an understandign of how JWT's work and their shortcomings. Then we integ
 - Testing Auth Package  
 - Auth Middleware  
 
-### Database Support
+### 9.0 - Database Support
 We add support for using a Postgres database to build out the business layer packages.
 
 - Kubernetes Support For Postgres
@@ -91,13 +91,13 @@ We add support for using a Postgres database to build out the business layer pac
 - Application Integration  
 - Schema Migration  
 
-### Readiness And Liveness
+### 10.0 - Readiness And Liveness
 We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the web handlers for this support.
 
 - Configure Kubernetes For Readiness and Liveness Probes  
 - Finalize Coding Of Both Handlers  
 
-### Business CRUD Packages
+### 11.0 - Business CRUD Packages
 We add the user business package for managing users in the system.
 
 - Package Oriented Design
@@ -105,7 +105,7 @@ We add the user business package for managing users in the system.
 - Unit Testing Support  
 - Writing And Running Unit Tests  
 
-### REST API
+### 12.0 - REST API
 We add the final web handlers that leverage all the engineering that has been performed. We write integration tests to validate all is working.
 
 - Writing User Handlers  
@@ -113,12 +113,12 @@ We add the final web handlers that leverage all the engineering that has been pe
 - Integration Testing Support  
 - Writing Integration Tests  
 
-### Running The Project
+### 13.0 - Running The Project
 We perform a final systems test that everything is working.
 
 - Running The Project  
 
-### Open Telemetry
+### 14.0 - Open Telemetry
 We add tracing to the project by integration Open Telemetry and Zipkin.
 
 - Web Framework Support  
