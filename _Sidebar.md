@@ -9,3 +9,4 @@
 * Security
 	* [Getting Started](https://github.com/ardanlabs/service/wiki/security-getting-started)
 	* [Steps](https://github.com/ardanlabs/service/wiki/security-steps)
+* [Course Outline](https://github.com/ardanlabs/service/wiki/course)
