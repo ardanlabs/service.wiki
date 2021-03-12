@@ -4,111 +4,120 @@ This is a class that teaches how to build production-level services in Go levera
 
 ## Video Class Repo Branch
 
-If you are watching the Ultimate Service video on the ArdanLabs education site, please use this branch in the repo.
+If you are watching the Ultimate Service 2.0 video on the ArdanLabs education site, please use this branch in the repo.
 
 https://github.com/ardanlabs/service/tree/class
 
 This branch represents the code that is explained. I will be going back into the studio in March, 2021 to re-record the video for all the changes in the past year.
 
-## Course Curriculum
+## Ultimate Service 2.1 Course Curriculum
 
 ### Introduction
 Introduction to the class and all the engineering things that you will learn.
 
-1.1: Macro-Level Engineering
+- Design Philosophy
+- Basic Guidelines
+- What To Expect
 
 ### Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as it related to modules.
 
-2.1: Module Mirrors  
-2.2: MVS Algorithm  
-2.3: Checksum Database  
-2.4: Major Version Imports  
-2.5: Vendoring  
+- Module Ecosystem and Workflow  
+- Module Mirrors and Checksum Database
+- Vendoring  
+- MVS Algorithm  
+- Privacy and Durability
 
 ### Project Setup
 We begin coding the service and focus on the things you need engineering answers for before you begin. We end with a service that can start and shutdown properly.
 
-3.1: Introduction  
-3.2: Logging  
-3.3: Configuration  
-3.4: Debugging / Metrics  
-3.5: Shutdown Signaling  
+- Introduction  
+- Logging Design Philosophy And Guidelines
+- Configuration Design Philosophy And Guidelines
+- Debugging / Metrics  
+- Shutdown Signaling  
 
-### Routing Basics
-We introduce a router for handling the application request traffic. Work from programming to engineering for the handlers.
+### HTTP Routing Basics
+We introduce a HTTP router for handling the application request traffic. Introduce the concepts and program the use of a router into the project.
 
-4.1: Handlers Package  
-4.2: Readiness Handlert  
+- Basic Structure Of A HTTP Router
+- Build Out The Readiness Handler  
 
 ### Web Framework
-We build out our own router my extending an existing one. This gives us a framework for injecting business logic in the processing of requests.
+We build out our own router by extending an existing one. This gives us a framework for injecting business logic in the processing of requests.
 
-5.1: Custom Handler  
-5.2: Gathering Trace Information  
-5.3: Middleware  
-5.4: Error Handling  
-5.5: Sending Responses  
-5.6: Handling Requests  
-
-### Middleware
-We add middleware functions for business level logic that needs to be injected in the processing of requests.
-
-6.1: Logging  
-6.2: Error Handling  
-6.3: Panic Handling  
-6.4: Metrics  
-
-### Authentication / Authorization
-We gain an understandign of how JWT's work and their shortcomings. Then we integration authentication and authorization support into the project.
-
-7.1: Understanding JWT  
-7.2: Private/Public Keys  
-7.3: Basic JWT generation  
-7.4: Auth Package  
-7.5: Testing Auth Package  
-7.6: Auth Middleware  
+- Custom Router
+- Custom Handler Function
+- Middleware  
+- Sending Responses  
 
 ### Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
-8.1: Installation  
-8.2: Clusters & Pods  
-8.3: Build Service Image  
-8.4: Configure K8s  
-8.5: Liveness Probe  
+- Tooling Installation  
+- Understanding Clusters & Pods  
+- Building Service Image  
+- Basic K8s Configuration
+- Start, Stop, And Update Running Service
+
+### Middleware
+We add middleware functions for business level logic that needs to be injected in the processing of requests.
+
+- Logging  
+- Error Handling  
+  - Understanding What Error Handling Means
+  - Declaring Custom Error Types
+  - Consistent Handling and Response
+- Panic Handling  
+- Metrics  
+
+### Authentication / Authorization
+We gain an understandign of how JWT's work and their shortcomings. Then we integration authentication and authorization support into the project.
+
+- Understanding JWT  
+- Private/Public Keys  
+- Basic Token generation  
+- Auth Package  
+- Testing Auth Package  
+- Auth Middleware  
 
 ### Database Support
 We add support for using a Postgres database to build out the business layer packages.
 
-9.1: Database Package  
-9.2: Application Integration  
-9.3: Schema  
+- Kubernetes Support For Postgres
+- Database Package  
+- Application Integration  
+- Schema Migration  
+
+### Readiness And Liveness
+We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the web handlers for this support.
+
+- Configure Kubernetes For Readiness and Liveness Probes  
+- Finalize Coding Of Both Handlers  
 
 ### Business CRUD Packages
 We add the user business package for managing users in the system.
 
-10.1: User Package  
-10.2: Business CRUD API  
-10.3: Testting Support: Docker  
-10.4: Testting Support: Unit  
-10.5: Writing / Running Tests  
+- Package Oriented Design
+- Developing User Package  
+- Unit Testing Support  
+- Writing And Running Unit Tests  
 
 ### REST API
 We add the final web handlers that leverage all the engineering that has been performed. We write integration tests to validate all is working.
 
-11.1: Bind Handlers  
-11.2: Writing Handlers  
-11.3: Integration Test Support  
-11.4: Writing Integration Tests  
+- Writing User Handlers  
+- Binding User Handlers  
+- Integration Testing Support  
+- Writing Integration Tests  
 
 ### Running The Project
 We perform a final systems test that everything is working.
 
-12.1: Running The Project  
+- Running The Project  
 
 ### Open Telemetry
 We add tracing to the project by integration Open Telemetry and Zipkin.
 
-13.1: Web Framework Support  
-13.2: Apply Trace Code  
+- Web Framework Support  
+- Apply Trace Code  
