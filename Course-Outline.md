@@ -81,6 +81,7 @@ We gain an understandign of how JWT's work and their shortcomings. Then we integ
 - Basic Token generation  
 - Auth Package  
 - Testing Auth Package  
+- Simple Keystore
 - Auth Middleware  
 
 ### 9.0 - Database Support
