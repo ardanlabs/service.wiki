@@ -20,37 +20,38 @@ Introduction to the class and all the engineering things that you will learn.
 - Design Philosophy
 - Basic Guidelines
 - What To Expect
+- Tooling To Install
 
 ### 2.0 - Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as it related to modules.
 
-- Module Ecosystem and Workflow  
+- Module Ecosystem and Workflow
 - Module Mirrors and Checksum Database
-- Vendoring  
-- MVS Algorithm  
+- Vendoring
+- MVS Algorithm
 - Privacy and Durability
 
 ### 3.0 - Project Setup
 We begin coding the service and focus on the things you need engineering answers for before you begin. We end with a service that can start and shutdown properly.
 
-- Introduction  
+- Introduction
 - Logging Design Philosophy And Guidelines
 - Configuration Design Philosophy And Guidelines
-- Debugging / Metrics  
-- Shutdown Signaling  
+- Debugging / Metrics
+- Shutdown Signaling
 
 ### 4.0 - HTTP Routing Basics
 We introduce a HTTP router for handling the application request traffic. Introduce the concepts and program the use of a router into the project.
 
 - Basic Structure Of A HTTP Router
-- Build Out The Readiness Handler  
+- Build Out The Readiness Handler
 
 ### 5.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
-- Tooling Installation  
-- Understanding Clusters & Pods  
-- Building Service Image  
+- Tooling Installation
+- Understanding Clusters & Pods
+- Building Service Image
 - Basic K8s Configuration
 - Start, Stop, And Update Running Service
 
@@ -59,68 +60,70 @@ We build out our own router by extending an existing one. This gives us a framew
 
 - Custom Router
 - Custom Handler Function
-- Middleware  
-- Sending Responses  
+- Middleware Support
+- Sending Responses
 
 ### 7.0 - Middleware
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
-- Logging  
-- Error Handling  
+- Logging
+- Error Handling
   - Understanding What Error Handling Means
   - Declaring Custom Error Types
   - Consistent Handling and Response
-- Panic Handling  
-- Metrics  
+- Panic Handling
+- Metrics
 
-### 8.0 - Authentication / Authorization
-We gain an understandign of how JWT's work and their shortcomings. Then we integration authentication and authorization support into the project.
+### 8.0 - JSON Web Tokens (JWT)
+We gain an understandign of how JWT's work and their shortcomings.
 
-- Understanding JWT  
-- Private/Public Keys  
-- Basic Token generation  
-- Auth Package  
-- Testing Auth Package  
-- Simple Keystore
-- Auth Middleware  
+- Understanding JWT
+- Private/Public Key Generation
+- Token Generation
+- Token Signature Validation
 
-### 9.0 - Database Support
+### 9.0 - Authentication / Authorization
+We integration authentication and authorization support into the project using JWT's and our own key store.
+ 
+- Auth Package
+- Keystore Package
+- Auth Middleware And Integration
+
+### 10.0 - Database Support
 We add support for using a Postgres database to build out the business layer packages.
 
 - Kubernetes Support For Postgres
-- Database Package  
-- Application Integration  
-- Schema Migration  
+- Database Package
+- Application Integration
+- Schema Migration
 
-### 10.0 - Readiness And Liveness
+### 11.0 - Readiness And Liveness
 We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the web handlers for this support.
 
-- Configure Kubernetes For Readiness and Liveness Probes  
-- Finalize Coding Of Both Handlers  
+- Configure Kubernetes For Readiness and Liveness Probes
+- Finalize Coding Of Both Handlers
 
-### 11.0 - Business CRUD Packages
+### 12.0 - Business CRUD Packages
 We add the user business package for managing users in the system.
 
 - Package Oriented Design
-- Developing User Package  
-- Unit Testing Support  
-- Writing And Running Unit Tests  
+- Developing User Package
+- Unit Testing
 
-### 12.0 - REST API
+### 13.0 - REST API
 We add the final web handlers that leverage all the engineering that has been performed. We write integration tests to validate all is working.
 
-- Writing User Handlers  
-- Binding User Handlers  
-- Integration Testing Support  
-- Writing Integration Tests  
+- Writing User Handlers
+- Binding User Handlers
+- Integration Testing
 
-### 13.0 - Running The Project
+### 14.0 - Running The Project
 We perform a final systems test that everything is working.
 
-- Running The Project  
+- Running The Full Project
 
-### 14.0 - Open Telemetry
+### 15.0 - Open Telemetry
 We add tracing to the project by integration Open Telemetry and Zipkin.
 
-- Web Framework Support  
-- Apply Trace Code  
+- Web Framework Support
+- Apply Trace Code
