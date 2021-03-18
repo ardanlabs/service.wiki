@@ -95,34 +95,46 @@ We add support for using a Postgres database to build out the business layer pac
 - Kubernetes Support For Postgres
 - Database Package
 - Application Integration
-- Schema Migration
 
 ### 11.0 - Readiness And Liveness
 We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the web handlers for this support.
 
-- Configure Kubernetes For Readiness and Liveness Probes
-- Finalize Coding Of Both Handlers
+- Configure Kubernetes For Readiness And Liveness Probes
+- Finalize Coding Of Handlers
 
-### 12.0 - Business CRUD Packages
+### 12.0 - Debug Handler Support
+We make changes to the web framework to have the option to add handlers to both the application mux and the debug mux. Then we move the readiness and liveness handlers to the debug mux.
+
+- Web Framework Changes
+- Changing Readiness And Liveness Handlers to Debug
+
+### 13.0 - Database Schema And Testing
+We define our schema and provide support for migration changes over time. We also provide support for seeding the databsase and running unit and integration tests.
+
+- Schema Migration
+- Database Seeding
+- Testing Support
+
+### 14.0 - Business CRUD Packages
 We add the user business package for managing users in the system.
 
 - Package Oriented Design
 - Developing User Package
 - Unit Testing
 
-### 13.0 - REST API
+### 15.0 - REST API
 We add the final web handlers that leverage all the engineering that has been performed. We write integration tests to validate all is working.
 
 - Writing User Handlers
 - Binding User Handlers
 - Integration Testing
 
-### 14.0 - Running The Project
+### 16.0 - Running The Project
 We perform a final systems test that everything is working.
 
 - Running The Full Project
 
-### 15.0 - Open Telemetry
+### 17.0 - Open Telemetry
 We add tracing to the project by integration Open Telemetry and Zipkin.
 
 - Web Framework Support
