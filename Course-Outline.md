@@ -90,7 +90,7 @@ We integration authentication and authorization support into the project using J
 - Auth Middleware And Integration
 
 ### 10.0 - Database Support
-We add support for using a Postgres database to build out the business layer packages.
+We add convenience support for using a Postgres database to build out the business layer packages. This initial coding of the package provides connectivity support and the use of sqlx.
 
 - Kubernetes Support For Postgres
 - Database Package
@@ -116,7 +116,7 @@ We define our schema and provide support for migration changes over time. We als
 - Testing Support
 
 ### 14.0 - Business CRUD Packages
-We add the user business package for managing users in the system.
+We add the user business package for managing users in the system. Provide support for adding, updating, and deleting users. Provide support to query users with some enhancements to the database package. Then write a unit test to validate the API is working.
 
 - Package Oriented Design
 - Developing User Package
