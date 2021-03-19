@@ -120,6 +120,7 @@ We add the user business package for managing users in the system.
 
 - Package Oriented Design
 - Developing User Package
+- Database Package Upgrades
 - Unit Testing
 
 ### 15.0 - REST API
