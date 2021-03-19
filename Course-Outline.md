@@ -130,13 +130,13 @@ We add the final web handlers that leverage all the engineering that has been pe
 - Binding User Handlers
 - Integration Testing
 
-### 16.0 - Running The Project
-We perform a final systems test that everything is working.
-
-- Running The Full Project
-
-### 17.0 - Open Telemetry
+### 16.0 - Open Telemetry
 We add tracing to the project by integration Open Telemetry and Zipkin.
 
 - Web Framework Support
 - Apply Trace Code
+
+### 17.0 - Running The Entire Project
+We perform a final systems test that everything is working.
+
+- Running And Executing Endpoints
