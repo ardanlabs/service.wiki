@@ -87,47 +87,56 @@ We integration authentication and authorization support into the project using J
  
 - Auth Package
 - Keystore Package
-- Auth Middleware And Integration
+- Auth Middleware
+- Application Integration
 
 ### 10.0 - Database Support
 We add convenience support for using a Postgres database to build out the business layer packages. This initial coding of the package provides connectivity support and the use of sqlx.
 
 - Kubernetes Support For Postgres
 - Database Package
+ - Sqlx Database Connectivity
+ - Checking Database Status
 - Application Integration
 
 ### 11.0 - Readiness And Liveness
-We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the web handlers for this support.
+We configure Kubernetes to run the readiness and liveness probes. We capture K8s information in environment variables and code the two web handlers for this support.
 
-- Configure Kubernetes For Readiness And Liveness Probes
-- Finalize Coding Of Handlers
+- Configure Kubernetes For Probing
+- Readiness Handler
+- Liveness Handler
 
 ### 12.0 - Debug Handler Support
 We make changes to the web framework to have the option to add handlers to both the application mux and the debug mux. Then we move the readiness and liveness handlers to the debug mux.
 
 - Web Framework Changes
-- Changing Readiness And Liveness Handlers to Debug
+- Reroute Readiness And Liveness Handlers
 
-### 13.0 - Database Schema And Testing
+### 13.0 - Database Migrations and Seeding
 We define our schema and provide support for migration changes over time. We also provide support for seeding the databsase and running unit and integration tests.
 
 - Schema Migration
 - Database Seeding
-- Testing Support
 
 ### 14.0 - Business CRUD Packages
-We add the user business package for managing users in the system. Provide support for adding, updating, and deleting users. Provide support to query users with some enhancements to the database package. Then write a unit test to validate the API is working.
+We add the user business package for managing users in the system. Provide support for adding, updating, and deleting users. Provide support to query users with some enhancements to the database package.
 
 - Package Oriented Design
 - Developing User Package
 - Database Package Upgrades
-- Unit Testing
+
+### 15.0 - Business CRUD Testing
+We add docker and unit testing support for writing tests against the user business package. Then we write the actual tests to hit the database.
+
+- Docker Package
+- Tests Package
+- Unit Tests For User Package
 
 ### 15.0 - REST API
 We add the final web handlers that leverage all the engineering that has been performed. We write integration tests to validate all is working.
 
-- Writing User Handlers
-- Binding User Handlers
+- Writing User Web Handlers
+- Binding User Web Handlers
 - Integration Testing
 
 ### 16.0 - Open Telemetry
