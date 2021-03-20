@@ -95,8 +95,8 @@ We add convenience support for using a Postgres database to build out the busine
 
 - Kubernetes Support For Postgres
 - Database Package
- - Sqlx Database Connectivity
- - Checking Database Status
+  - Sqlx Database Connectivity
+  - Checking Database Status
 - Application Integration
 
 ### 11.0 - Readiness And Liveness
