@@ -4,7 +4,7 @@ This class that teaches how to build production-level services in Go leveraging 
 
 [Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)
 
-## Video Class Repo Branch
+## Ultimate Service 2.0 - Video Class Repo Branch
 
 If you are watching the Ultimate Service 2.0 video on the ArdanLabs education site, please use this branch in the repo.
 
@@ -12,7 +12,7 @@ https://github.com/ardanlabs/service/tree/class
 
 This branch represents the code that is explained. I will be going back into the studio in March, 2021 to re-record the video for all the changes in the past year.
 
-## Ultimate Service 2.1 Course Curriculum
+## Ultimate Service 3.0 - Live Training Course Curriculum
 
 ### 1.0 - Introduction
 Introduction to the class and all the engineering things that you will learn.
