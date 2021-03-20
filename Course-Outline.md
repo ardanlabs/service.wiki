@@ -10,7 +10,7 @@ If you are watching the Ultimate Service 2.0 video on the ArdanLabs education si
 
 https://github.com/ardanlabs/service/tree/class
 
-This branch represents the code that is explained. I will be going back into the studio in March, 2021 to re-record the video for all the changes in the past year.
+This branch represents the code that is explained. I will be going back into the studio in April, 2021 to record the video for Ultimate Service 3.0.
 
 ## Ultimate Service 3.0 - Live Training Course Curriculum
 
