@@ -33,3 +33,18 @@ This project contains the following features:
 ## Business Problem
 
 The service project is solving the problem of providing a backend for a sales-api that supports the running of a multi-family garage sale. Authenticated users can manage users, products and sales.
+
+## Services
+
+The following services are used within the scope of the project.
+
+### Internal Services
+
+* **app/sales-admin**.    : Command line tool to help manage the system and database.
+* **app/sales-api**       : Service that provides CRUD based endpoints for the garage sale business problem.
+* **app/sidecar/metrics** : Sidecar for handling support for metics data. Showcases how a sidecar can be used.
+
+### External Services
+
+* **postgres**.       : Database used to store users, products, and sales.
+* **zipkin**          : System used to collect and query application traces.
