@@ -8,7 +8,7 @@ From the beginning of the course, you will pair program with the instructor Bill
 
 With each new feature that is added to the service, you will learn how to deploy to and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
 
-**For more information, please see the [Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**
+**For futher information, please see the [Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**
 
 ## Ultimate Service 2.0 - Video Class Repo Branch
 
