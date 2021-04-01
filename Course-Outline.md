@@ -1,6 +1,10 @@
-## Description
+<img src="https://www.ardanlabs.com/images/ardanlabs-logo.svg" width="250">
 
-This class teaches how to build production-level services in Go leveraging the power of Kubernetes. From the beginning, you will pair program with the instructor walking through the design philosophies and guidelines for building services in Go. With each new feature that is added to the service, you will learn how to deploy to and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
+## Ultimate Service 3.0
+
+_This course teaches you how to build production-level services in Go, leveraging the power of Kubernetes._
+
+From the beginning, you will pair program with the instructor walking through the design philosophies and guidelines for building services in Go. With each new feature that is added to the service, you will learn how to deploy to and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
 
 [Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)
 
@@ -10,7 +14,7 @@ If you are watching the Ultimate Service 2.0 video on the ArdanLabs education si
 
 https://github.com/ardanlabs/service/tree/class
 
-This branch represents the code that is explained. I will be going back into the studio in April 2021 to record the video for Ultimate Service 3.0.
+This branch represents the code that is explained. _I will be going back into the studio in April 2021 to record the video for Ultimate Service 3.0._
 
 ## Ultimate Service 3.0 - Live Training Course Curriculum
 
@@ -188,7 +192,7 @@ We add the web handlers for the new user CRUD support. We also write integration
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
 - Foundation/Web Package
-  - Integrate OTEL Web Handler Into the Framework
+  - Integrate OTEL Web Handler into the Framework
 - App/Main Package
   - Create A Zipkin Exporter
   - Configure OTEL for Zipkin
