@@ -4,7 +4,7 @@
 
 _This course teaches you how to build production-level services in Go, leveraging the power of Kubernetes._
 
-From the start of the course, you will pair program with the instructor as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering production-ready Go service.
+From the beginning of the course, you will pair program with the instructor as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering production-ready Go service.
 
 With each new feature that is added to the service, you will learn how to deploy to and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
 
