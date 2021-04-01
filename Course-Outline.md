@@ -6,7 +6,7 @@ _This course teaches you how to build production-level services in Go, leveragin
 
 From the beginning of the course, you will pair program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a production-ready Go service.
 
-With each new feature that is added to the service, you will learn how to deploy to and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
+With each new feature that is added to the service, you will learn how to deploy and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repo for personal access and review.
 
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
