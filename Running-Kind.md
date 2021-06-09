@@ -8,6 +8,8 @@ To install the K8s kubectl client follow these [instructions](https://kubernetes
 
 To install the Kustomize client follow these [instructions](https://kubernetes-sigs.github.io/kustomize/installation/).
 
+Make sure Docker is running with at least 4 CPUs.
+
 ## Commands
 
 Run these commands in the order they are presented.
