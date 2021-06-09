@@ -163,7 +163,7 @@ If you want to run a little load on the service you can use `hey`.
 $ hey -H "Authorization: Bearer ${TOKEN}" -c 100 -n 10000 http://0.0.0.0:3000/v1/users/1/2
 ```
 
-### 09: View Traces
+### View Traces
 
 If you want to see a few of the traces generated.
 
