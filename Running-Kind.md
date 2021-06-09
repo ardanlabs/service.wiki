@@ -29,7 +29,7 @@ This command will start the cluster via Docker. It assigns the name `ardan-start
 ```
 $ make kind-up
 
-kind create cluster --image kindest/node:v1.20.0 --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
+kind create cluster --image kindest/node:v1.21.1 --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
 ```
 
 ### `make kind-down`
