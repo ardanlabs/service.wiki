@@ -3,7 +3,9 @@
 The following items are required to build and run the services associated with the project.
 
 ### Docker
-This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/). Your settings should provide Docker 4 CPUs at the very least.
+This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/).
+
+** Your settings should provide Docker 4 CPUs at the very least.
 
 ### Staticcheck
 This project uses Staticcheck as the linter for code correctness and Go idioms. Running tests will require the use of Staticcheck. Information on installing Staticcheck can be found [here](https://staticcheck.io/docs).
