@@ -22,98 +22,106 @@ This command builds all the containers for use in the K8s cluster.
 $ make all
 ```
 
-### `make kind-up`
+### `make dev-up`
 
 This command will start the cluster via Docker. It assigns the name `ardan-starter-cluster` to the cluster and configures the cluster to run as a single Node for simplicity. It also opens all ports for easy development access.
 
 ```
-$ make kind-up
+$ make dev-up
 
 kind create cluster --image kindest/node:v1.21.1 --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
 ```
 
-### `make kind-down`
+### `make dev-down`
 
 This command will delete the KIND cluster and everything inside of it.
 
 ```
-$ make kind-down
+$ make dev-down
 
 kind delete cluster --name ardan-starter-cluster
 ```
 
-### `make kind-load`
+### `make dev-load`
 
 This command loads the `sales-api` and `metrics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registry.
 
 ```
-$ make kind-load
+$ make dev-load
 
-kind load docker-image gcr.io/ardan-starter-kit/sales-api-amd64:1.0 --name ardan-starter-cluster
-kind load docker-image gcr.io/ardan-starter-kit/metrics-amd64:1.0 --name ardan-starter-cluster
+kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
+kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
 ```
 
-### `make kind-services`
+### `make dev-services`
 
 This command deploys two PODS into the cluster. One POD is for the Postgres database and the second POD contains the `sales-api`, `metrics` and `zipkin` services.
 
 ```
-$ make kind-services
+$ make dev-services
 
 kustomize build z/k8s/dev | kubectl apply -f -
 ```
 
-### `make kind-logs`
+### `make dev-logs`
 
 This command shows the logs from the services running inside the `sales-api` POD. This will show the current logs and maintain the watch.
 
 ```
-$ make kind-logs
+$ make dev-logs
 
-kubectl logs -lapp=sales-api --all-containers=true -f
+kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go
+
+
+$ make dev-logs-sales
+
+kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go -service=SALES-API | jq
 ```
 
-### `make kind-status`
+### `make dev-status`
 
 The command provides status information about the cluster. It is useful when loading new instances of the services.
 
 ```
-$ make kind-status
+$ make dev-status
 
-kubectl get nodes
-kubectl get pods --watch
+kubectl get nodes -o wide
+kubectl get svc -o wide
+kubectl get pods -o wide --watch
 ```
 
-### `make kind-status-full`
+### `make dev-status-full`
 
 The command provides detailed information about the services running inside the sales-api pod. Useful for debugging loading issues.
 
 ```
-$ make kind-status-full
+$ make dev-status-full
 
-kubectl describe pod -lapp=sales-api
+kubectl describe nodes
+kubectl describe svc
+kubectl describe pod -l app=sales
 ```
 
-### `make kind-update`
+### `make dev-update`
 
 This command provides a mechanism for building, loading and updating code changes from the `sales-api` service inside the running k8s environment.
 ```
-$ make kind-update
+$ make dev-update
 
 -- Builds new docker image for the `sales-api`
 kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
-kubectl delete pods -lapp=sales-api
+kubectl delete pods -l app=sales
 ```
 
-### `make kind-metrics`
+### `make dev-metrics`
 
 This command provides a mechanism for building, loading and updating code changes from the `metrics` service inside the running k8s environment.
 ```
-$ make kind-metrics
+$ make dev-metrics
 
 -- Builds new docker image for the `metrics`
 kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
-kubectl delete pods -lapp=sales-api
+kubectl delete pods -l app=sales
 ```
 
 ### Seed Database
@@ -123,7 +131,7 @@ You are now ready to test if the system is operational. You must seed the databa
 Get information about the pod. You need the pod name.
 
 ```
-$ make kind-shell
+$ make dev-shell
 
 kubectl exec -it $(POD_NAME) --container app -- /bin/sh
 ```
