@@ -27,7 +27,6 @@ This project contains the following features:
 * Use of Docker, Docker Compose, and Makefiles.
 * Vendoring dependencies with Modules, requires Go 1.12 or higher.
 * Continuous deployment pipeline.
-* Serverless deployments.
 * Integration with CircleCI for enterprise-level CI/CD.
 
 ## Business Problem
