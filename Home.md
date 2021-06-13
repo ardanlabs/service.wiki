@@ -13,6 +13,8 @@ This project should not be considered a web framework. Coding is a discovery pro
 
 This project contains the following features:
 
+* Ground up architecture and design for Kubernetes.
+* Configure and manage local and production K8s environments.
 * Minimal web service application framework.
 * Middleware integration.
 * Database support using Postgres.
@@ -26,9 +28,7 @@ This project contains the following features:
 * Vendoring dependencies with Modules, requires Go 1.12 or higher.
 * Continuous deployment pipeline.
 * Serverless deployments.
-* CLI with boilerplate templates to reduce repetitive copy/pasting.
 * Integration with CircleCI for enterprise-level CI/CD.
-* GCP/GKE and Local Kind support for Kubernetes.
 
 ## Business Problem
 
