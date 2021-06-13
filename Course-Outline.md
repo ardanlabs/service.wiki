@@ -67,10 +67,11 @@ We introduce an HTTP router for handling the application request traffic. We lea
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
 - Tooling Installation
-- Understanding Clusters and Pods
+- Understanding Clusters, Nodes and Pods
 - Zarf Layer
   - Building Service Image
-  - Basic K8s Configuration
+  - Base and Dev K8s Configuration
+  - Patching Different Environments
   - Start, Stop, and Update Running Service
 
 ### 6.0 - Web Framework
