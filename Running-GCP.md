@@ -39,31 +39,31 @@ ZONE = us-central1-b
 
 Run these commands in the order they are presented.
 
-### `make gcp-config`
+### `make stg-config`
 
 This command will configure your terminal environment for using GCP/GKE. 
 
 ```
-$ make gcp-config
+$ make stg-config
 
 gcloud config set project $(PROJECT)
 gcloud config set compute/zone $(ZONE)
 gcloud auth configure-docker
 ```
 
-### `make gcp-project` (Optional)
+### `make stg-project` (Optional)
 
 This command only has to be executed one time. This will create the initial project in the GCP environment. The environmental variable `$(ACCOUNT_ID)` is not set in the `makefile` for security reasons. It is recommended that you run that command directly on the command line. Follow any directions for setting up billing with the project.
 
 ```
-$ make gcp-project
+$ make stg-project
 
 gcloud projects create $(PROJECT)
 gcloud beta billing projects link $(PROJECT) --billing-account=$(ACCOUNT_ID)
 gcloud services enable container.googleapis.com
 ```
 
-### `make gcp-cluster`
+### `make stg-cluster`
 
 This command creates a cluster in the project which will contain two `Nodes`. Within each `Node`, we will eventually run a `Pod` that contains the services we are building and managing in this project.
 
@@ -72,64 +72,64 @@ A [Node](https://kubernetes.io/docs/concepts/architecture/nodes/) is a worker ma
 A [Pod](https://kubernetes.io/docs/concepts/workloads/pods/) is a group of one or more containers, with shared storage/network, and a specification for how to run the containers. A `Pod’s` contents are always co-located and co-scheduled, and run in a shared context. 
 
 ```
-$ make gcp-cluster
+$ make stg-cluster
 
 gcloud container clusters create $(CLUSTER) --enable-ip-alias --num-nodes=2 --machine-type=n1-standard-2
 gcloud compute instances list
 ```
 
-### `make gcp-upload`
+### `make stg-upload`
 
 This command uploads the two service containers we build into the Google Container Registery (GCR). It's from the GCR that we reference the containers you want to run in the `Pod`.
 
 ```
-$ make gcp-upload
+$ make stg-upload
 
 docker push gcr.io/$(PROJECT)/sales-api-amd64:1.0
 docker push gcr.io/$(PROJECT)/metrics-amd64:1.0
 ```
 
-### `make gcp-database`
+### `make stg-database`
 
 This command creates a Postgres database in GCP. It is a bare-bones database using the default network setup. This is important because eventually you need the `Pod` to connect to this database using a private ip address over the default network. There is no public ip address assigned at this time. You can enter the GCP console for this database and whitelist your public IP address for outside access or use step 09. It's important this database and the cluster exist in the same zone.
 
 ```
-$ make gcp-database
+$ make stg-database
 
 gcloud beta sql instances create $(DATABASE) --database-version=POSTGRES_9_6 --no-backup --tier=db-f1-micro --zone=$(ZONE) --no-assign-ip --network=default
 gcloud sql instances describe $(DATABASE)
 ```
 
-### `make gcp-db-assign-ip` (Optional)
+### `make stg-db-assign-ip` (Optional)
 
 This command is not needed. This command will white-list your public IP address on the databse.
 
 ```
-$ make gcp-db-assign-ip
+$ make stg-db-assign-ip
 
 gcloud sql instances patch $(DATABASE) --authorized-networks=[$(PUBLIC-IP)/32]
 gcloud sql instances describe $(DATABASE)
 ```
 
-### `make gcp-db-private-ip`
+### `make stg-db-private-ip`
 
 This command retrieves the private ip address of the database. This is needed to configure the deployment of the services.
 
 ```
-$ make gcp-db-private-ip
+$ make stg-db-private-ip
 
 # IMPORTANT: Make sure you run this command and get the private IP of the DB.
 gcloud sql instances describe $(DATABASE)
 ```
 
-### `make gcp-services`
+### `make stg-services`
 
 This command deploys the containers into a single POD and runs them across the two nodes.
 
 You must edit the first line and add the private IP retrieved by the last command.
 
 ```
-$ make gcp-services
+$ make stg-services
 
 # These scripts needs to be edited for the PROJECT and PRIVATE_DB_IP markers before running.
 kubectl create -f gke-deploy-sales-api.yaml
