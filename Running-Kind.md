@@ -22,102 +22,102 @@ This command builds all the containers for use in the K8s cluster.
 $ make all
 ```
 
-### `make dev-up`
+### `make kind-up`
 
 This command will start the cluster via Docker. It assigns the name `ardan-starter-cluster` to the cluster and configures the cluster to run as a single Node for simplicity. It also opens all ports for easy development access.
 
 ```
-$ make dev-up
+$ make kind-up
 
 kind create cluster --image kindest/node:v1.21.1 --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
 ```
 
-### `make dev-down`
+### `make kind-down`
 
 This command will delete the KIND cluster and everything inside of it.
 
 ```
-$ make dev-down
+$ make kind-down
 
 kind delete cluster --name ardan-starter-cluster
 ```
 
-### `make dev-load`
+### `make kind-load`
 
 This command loads the `sales-api` and `metrics` containers into the k8s environment. The `zipkin` and `postgres` containers don't need to be loaded since K8s can find them in the Docker registry.
 
 ```
-$ make dev-load
+$ make kind-load
 
 kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
 kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
 ```
 
-### `make dev-services`
+### `make kind-services`
 
 This command deploys two PODS into the cluster. One POD is for the Postgres database and the second POD contains the `sales-api`, `metrics` and `zipkin` services.
 
 ```
-$ make dev-services
+$ make kind-services
 
 kustomize build z/k8s/dev | kubectl apply -f -
 ```
 
-### `make dev-logs`
+### `make kind-logs`
 
 This command shows the logs from the services running inside the `sales-api` POD. This will show the current logs and maintain the watch.
 
 ```
-$ make dev-logs
+$ make kind-logs
 
 kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go
 
 
-$ make dev-logs-sales
+$ make kind-logs-sales
 
 kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go -service=SALES-API | jq
 ```
 
-### `make dev-status`
+### `make kind-status`
 
 The command provides status information about the cluster. It is useful when loading new instances of the services.
 
 ```
-$ make dev-status
+$ make kind-status
 
 kubectl get nodes -o wide
 kubectl get svc -o wide
 kubectl get pods -o wide --watch
 ```
 
-### `make dev-status-full`
+### `make kind-status-full`
 
 The command provides detailed information about the services running inside the sales-api pod. Useful for debugging loading issues.
 
 ```
-$ make dev-status-full
+$ make kind-status-full
 
 kubectl describe nodes
 kubectl describe svc
 kubectl describe pod -l app=sales
 ```
 
-### `make dev-update`
+### `make kind-update`
 
 This command provides a mechanism for building, loading and updating code changes from the `sales-api` service inside the running k8s environment.
 ```
-$ make dev-update
+$ make kind-update
 
 -- Builds new docker image for the `sales-api`
 kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
 kubectl delete pods -l app=sales
 ```
 
-### `make dev-metrics`
+### `make kind-metrics`
 
 This command provides a mechanism for building, loading and updating code changes from the `metrics` service inside the running k8s environment.
 ```
-$ make dev-metrics
+$ make kind-metrics
 
 -- Builds new docker image for the `metrics`
 kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
@@ -131,7 +131,7 @@ You are now ready to test if the system is operational. You must seed the databa
 Get information about the pod. You need the pod name.
 
 ```
-$ make dev-shell
+$ make kind-shell
 
 kubectl exec -it $(POD_NAME) --container app -- /bin/sh
 ```
