@@ -61,6 +61,8 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
   - Patching
 
 ### 5.0 - Initial Service Design
+We begin to build the service with a focus on a clean startup and shutdown. This includes introducing logging, configuration, and running in K8s.
+
 - App/Main Package
   - Logging Support
     - Logging Design Philosophies and Guidelines
