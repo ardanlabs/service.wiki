@@ -82,26 +82,18 @@ We begin to build the service with a focus on a clean startup and shutdown. This
   - Build and Run the Service
 
 ### 6.0 - HTTP Routing Basics
-We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project.
+We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
 
 - App/Handlers Package
   - Basic Structure of an HTTP Router
-  - Build the Readiness Handler
-- K8s
-  - Build and Run the Service
-
-### 7.0 - Readiness and Liveness
-We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
-
+  - Add a Readiness Handler
+  - Add a Liveness Handler Providing Application Information
 - Zarf Layer
   - Configure Kubernetes for Probing
-- App/Handlers Package
-  - Readiness Handler
-  - Liveness Handler Providing Application Information
 - K8s
   - Build and Run the Service
 
-### 8.0 - Web Framework
+### 7.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic into the processing of requests. It also allows for more consistency in the handling of requests.
 
 - Foundation/Web Package
@@ -112,7 +104,7 @@ We build out our own router by extending an existing one. This gives us a framew
 - K8s
   - Build and Run the Service
 
-### 9.0 - Middleware
+### 8.0 - Middleware
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
 - Business/Mid Package
@@ -126,7 +118,7 @@ We add middleware functions for business-level logic that needs to be injected i
 - K8s
   - Build and Run the Service
 
-### 10.0 - Debug Handler Support
+### 9.0 - Debug Handler Support
 We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
 
 - Foundation/Web Package
@@ -138,7 +130,7 @@ We make changes to the web framework to have the option to add handlers to both 
 - K8s
   - Build and Run the Service
 
-### 11.0 - JSON Web Tokens (JWT)
+### 10.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
 - Understanding JWT
@@ -147,7 +139,7 @@ We gain an understanding of how JWT's work and their shortcomings.
   - Token Generation
   - Token Signature Validation
 
-### 12.0 - Authentication / Authorization
+### 11.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
  
 - Business/Auth Package
@@ -165,7 +157,7 @@ We integrate authentication and authorization support into the project by develo
 - K8s
   - Build and Run the Service
 
-### 13.0 - Database Support
+### 12.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
 - Zarf Layer
@@ -175,10 +167,11 @@ We add a Postgres database to our K8s deployment. Then we write a small database
   - Checking Database Status
 - App/Main Package
   - Add Database to Application Startup
+  - Update Readiness Handler to Perform DB Checks
 - K8s
   - Build and Run the Service
 
-### 14.0 - Database Migrations and Seeding
+### 13.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
 
 - Business/Data/Schema Package
@@ -186,7 +179,7 @@ We define our schema and provide support for migration schema changes over time.
   - Application Schema Migrations
   - Seeding Data
 
-### 15.0 - Business CRUD Packages
+### 14.0 - Business CRUD Packages
 We add the user business package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
 
 - Business/Data/User Package
@@ -195,7 +188,7 @@ We add the user business package for managing users in the system. We provide su
 - Foundation/Database Package
   - Query Support Functions
 
-### 16.0 - Business CRUD Testing
+### 15.0 - Business CRUD Testing
 We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
 
 - Foundation/Docker Package
@@ -205,7 +198,7 @@ We add docker and unit testing support for writing tests against a live database
 - Business/Data/User Package
   - Write Unit Tests
 
-### 17.0 - REST API
+### 16.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
 - App/Handlers Package
@@ -216,7 +209,7 @@ We add the web handlers for the new user CRUD support. We also write integration
 - App/Tests Package
   - Write Integration Tests for Users
 
-### 18.0 - Open Telemetry
+### 17.0 - Open Telemetry
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
 - Foundation/Web Package
@@ -228,7 +221,7 @@ We add tracing to the project by integrating Open Telemetry and Zipkin.
 - Apply Trace Code
   - Add Tracing Calls Inside Functions to Trace
 
-### 19.0 - Running The Entire Project
+### 18.0 - Running The Entire Project
 We perform a final systems test that everything is working.
 
 - Running and Executing Endpoints
