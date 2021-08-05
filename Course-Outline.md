@@ -62,9 +62,9 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
     - Core YAML
     - Quotas
     - Patching
-  - Makefile
-    - Kind Commands
-    - K8s Commands  
+- Makefile
+  - Kind Commands
+  - K8s Commands  
 - K8s
   - Build and Run the Service
 
