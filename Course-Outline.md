@@ -54,11 +54,19 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
 
 - Tooling Installation
 - Understanding Clusters, Nodes and Pods
+- Write Basic Service for Testing
 - Zarf Layer
+  - Docker Images
   - Kind Configuration
-  - Base and development K8s Configuration
-  - Quotas
-  - Patching
+  - K8s Configuration
+    - Core YAML
+    - Quotas
+    - Patching
+  - Makefile
+    - Kind Commands
+    - K8s Commands  
+- K8s
+  - Build and Run the Service
 
 ### 5.0 - Initial Service Design
 We begin to build the service with a focus on a clean startup and shutdown. This includes introducing logging, configuration, and running in K8s.
@@ -70,11 +78,8 @@ We begin to build the service with a focus on a clean startup and shutdown. This
     - Configuration Design Philosophies and Guidelines
   - Debugging / Metrics Support
   - Shutdown Signaling and Load Shedding
-- Zarf Layer
-  - Building Service Image
-  - Base and Dev K8s Configuration
-  - Patching Different Environments
-  - Start, Stop, and Update Running Service
+- K8s
+  - Build and Run the Service
 
 ### 6.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project.
@@ -82,8 +87,21 @@ We introduce an HTTP router for handling the application request traffic. We lea
 - App/Handlers Package
   - Basic Structure of an HTTP Router
   - Build the Readiness Handler
+- K8s
+  - Build and Run the Service
 
-### 7.0 - Web Framework
+### 7.0 - Readiness and Liveness
+We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
+
+- Zarf Layer
+  - Configure Kubernetes for Probing
+- App/Handlers Package
+  - Readiness Handler
+  - Liveness Handler Providing Application Information
+- K8s
+  - Build and Run the Service
+
+### 8.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic into the processing of requests. It also allows for more consistency in the handling of requests.
 
 - Foundation/Web Package
@@ -91,8 +109,10 @@ We build out our own router by extending an existing one. This gives us a framew
   - Custom Handler Function
   - Middleware Support
   - Sending Responses
+- K8s
+  - Build and Run the Service
 
-### 8.0 - Middleware
+### 9.0 - Middleware
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
 - Business/Mid Package
@@ -103,8 +123,22 @@ We add middleware functions for business-level logic that needs to be injected i
     - Consistent Handling and Response
   - Panic Handling
   - Metrics
+- K8s
+  - Build and Run the Service
 
-### 9.0 - JSON Web Tokens (JWT)
+### 10.0 - Debug Handler Support
+We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
+
+- Foundation/Web Package
+  - Support for Adding Routes Under Debug
+- App/Handlers Package
+  - Reroute Readiness and Liveness Under Debug
+- Zarf Layer
+  - Configure Kubernetes for New Ports
+- K8s
+  - Build and Run the Service
+
+### 11.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
 - Understanding JWT
@@ -113,7 +147,7 @@ We gain an understanding of how JWT's work and their shortcomings.
   - Token Generation
   - Token Signature Validation
 
-### 10.0 - Authentication / Authorization
+### 12.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
  
 - Business/Auth Package
@@ -128,9 +162,10 @@ We integrate authentication and authorization support into the project by develo
   - Add Auth to Application Startup
 - App/Handlers Package
   - Integrate Auth Middleware to a Route
-- Test Auth is Working
+- K8s
+  - Build and Run the Service
 
-### 11.0 - Database Support
+### 13.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
 - Zarf Layer
@@ -140,27 +175,8 @@ We add a Postgres database to our K8s deployment. Then we write a small database
   - Checking Database Status
 - App/Main Package
   - Add Database to Application Startup
-
-### 12.0 - Readiness and Liveness
-We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
-
-- Zarf Layer
-  - Configure Kubernetes for Probing
-- App/Handlers Package
-  - Readiness Handler Hitting Database
-  - Liveness Handler Providing Application Information
-- Test Probes are Working
-
-### 13.0 - Debug Handler Support
-We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
-
-- Foundation/Web Package
-  - Support for Adding Routes Under Debug
-- App/Handlers Package
-  - Reroute Readiness and Liveness Under Debug
-- Zarf Layer
-  - Configure Kubernetes for New Routes
-- Test Probes are Working
+- K8s
+  - Build and Run the Service
 
 ### 14.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
