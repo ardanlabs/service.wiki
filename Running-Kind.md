@@ -29,7 +29,11 @@ This command will start the cluster via Docker. It assigns the name `ardan-start
 ```
 $ make kind-up
 
-kind create cluster --image kindest/node:v1.21.1 --name ardan-starter-cluster --config z/k8s/dev/kind-config.yaml
+kind create cluster \
+	--image kindest/node:v1.21.1@sha256:69860bda5563ac81e3c0057d654b5253219618a22ec3a346306239bba8cfa1a6 \
+	--name ardan-starter-cluster \
+	--config zarf/k8s/kind/kind-config.yaml
+kubectl config set-context --current --namespace=sales-system
 ```
 
 ### `make kind-down`
@@ -53,14 +57,16 @@ kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
 kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
 ```
 
-### `make kind-services`
+### `make kind-apply`
 
 This command deploys two PODS into the cluster. One POD is for the Postgres database and the second POD contains the `sales-api`, `metrics` and `zipkin` services.
 
 ```
-$ make kind-services
+$ make kind-apply
 
-kustomize build z/k8s/dev | kubectl apply -f -
+kustomize build zarf/k8s/kind/database-pod | kubectl apply -f -
+kubectl wait --namespace=database-system --timeout=120s --for=condition=Available deployment/database-pod
+kustomize build zarf/k8s/kind/sales-pod | kubectl apply -f -
 ```
 
 ### `make kind-logs`
@@ -75,7 +81,7 @@ kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfm
 
 $ make kind-logs-sales
 
-kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go -service=SALES-API | jq
+kubectl logs -l app=sales --all-containers=true -f --tail=100 | go run app/logfmt/main.go -service=SALES-API
 ```
 
 ### `make kind-status`
@@ -87,7 +93,7 @@ $ make kind-status
 
 kubectl get nodes -o wide
 kubectl get svc -o wide
-kubectl get pods -o wide --watch
+kubectl get pods -o wide --watch --all-namespaces
 ```
 
 ### `make kind-status-full`
@@ -95,7 +101,7 @@ kubectl get pods -o wide --watch
 The command provides detailed information about the services running inside the sales-api pod. Useful for debugging loading issues.
 
 ```
-$ make kind-status-full
+$ make kind-describe
 
 kubectl describe nodes
 kubectl describe svc
@@ -110,18 +116,7 @@ $ make kind-update
 
 -- Builds new docker image for the `sales-api`
 kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
-kubectl delete pods -l app=sales
-```
-
-### `make kind-metrics`
-
-This command provides a mechanism for building, loading and updating code changes from the `metrics` service inside the running k8s environment.
-```
-$ make kind-metrics
-
--- Builds new docker image for the `metrics`
-kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
-kubectl delete pods -l app=sales
+kubectl rollout restart deployment sales-pod
 ```
 
 ### Seed Database
