@@ -143,7 +143,7 @@ $ ./admin --db-disable-tls=1 seed
 Before any requests can be sent you must acquire an auth token. Make a request using HTTP Basic auth with the test user email and password to get the token.
 
 ```
-$ curl --user "admin@example.com:gophers" http://0.0.0.0:3000/v1/users/token/54bb2165-71e1-41a6-af3e-7da4a0e1e2c1
+$ curl --user "admin@example.com:gophers" http://0.0.0.0:3000/v1/users/token
 ```
 
 I suggest putting the resulting token in an environment variable like `$TOKEN`.
