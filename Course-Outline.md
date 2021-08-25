@@ -31,10 +31,9 @@ A walkthrough of how the module ecosystem works. We talk about the engineering d
 
 - 2.1: Adding Dependencies
 - 2.2: Module Mirrors and Checksum Database
-- 2.3: Privacy and Durability
-- 2.4: Vendoring
-- 2.5: MVS Algorithm
-- 2.6: Upgrading Dependencies
+- 2.3: Vendoring
+- 2.4: MVS Algorithm
+- 2.5: Upgrading Dependencies
 
 ### 3.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
