@@ -23,10 +23,8 @@ This branch represents the code that is explained. _I will be going back into th
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
 
-- 1.1: Design Philosophy
-- 1.2: Basic Guidelines
-- 1.3: What to Expect
-- 1.4: Tooling to Install
+- 1.1: Design Philosophy, Guidelines, What to Expect
+- 1.2: Tooling to Install
 
 ### 2.0 - Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as they relate to modules.
