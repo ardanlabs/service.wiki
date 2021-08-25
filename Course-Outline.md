@@ -23,63 +23,47 @@ This branch represents the code that is explained. _I will be going back into th
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
 
-- Design Philosophy
-- Basic Guidelines
-- What to Expect
-- Tooling to Install
+- 1.1: Design Philosophy
+- 1.2: Basic Guidelines
+- 1.3: What to Expect
+- 1.4: Tooling to Install
 
 ### 2.0 - Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as they relate to modules.
 
-- Module Ecosystem and Workflow
-- Adding and Upgrading Dependencies
-- Module Mirrors and Checksum Database
-- Vendoring
-- MVS Algorithm
-- Privacy and Durability
+- 2.1: Module Ecosystem and Workflow
+- 2.2: Adding and Upgrading Dependencies
+- 2.3: Module Mirrors and Checksum Database
+- 2.4: Privacy and Durability
+- 2.5: Vendoring
+- 2.6: MVS Algorithm
 
-### 3.0 - Project Setup
-We begin coding the service and focus on the things you need engineering answers for as you begin. We end with a service that can start and shutdown properly.
-
-- Introduction
-- Project Layers, Policies, and Guidelines
-  - Application Layer
-  - Business Layer
-  - Foundation Layer
-  - Vendor Layer
-  - Zarf Layer
-
-### 4.0 - Kubernetes
+### 3.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
-- Tooling Installation
-- Understanding Clusters, Nodes and Pods
-- Write Basic Service for Testing
-- Zarf Layer
-  - Docker Images
-  - Kind Configuration
-  - K8s Configuration
-    - Core YAML
-    - Quotas
-    - Patching
-- Makefile
-  - Kind Commands
-  - K8s Commands  
-- K8s
-  - Build and Run the Service
+- 3.1: Tooling Installation
+- 3.2: Understanding Clusters, Nodes and Pods
+- 3.3: Write Basic Service for Testing
+- 3.4: Zarf Layer
+  - 3.4.1: Docker Images
+  - 3.4.2: Kind Configuration
+  - 3.4.3: Core K8s Configuration
+  - 3.4.4: K8s Quotas / Patching
+
+### 4.0 - Project Setup
+We begin coding the service and focus on the things you need engineering answers for as you begin. We end with a service that can start and shutdown properly.
+
+- 4.1: Introduction
+- 4.2: Project Layers, Policies, and Guidelines
 
 ### 5.0 - Initial Service Design
 We begin to build the service with a focus on a clean startup and shutdown. This includes introducing logging, configuration, and running in K8s.
 
-- App/Main Package
-  - Logging Support
-    - Logging Design Philosophies and Guidelines
-  - Configuration Support
-    - Configuration Design Philosophies and Guidelines
-  - Debugging / Metrics Support
-  - Shutdown Signaling and Load Shedding
-- K8s
-  - Build and Run the Service
+- 5.1: Logging Support
+- 5.2: Configuration Support
+- 5.3: Debugging / Metrics Support
+- 5.4: Shutdown Signaling and Load Shedding
+- 5.5: K8s Build and Run the Service
 
 ### 6.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
