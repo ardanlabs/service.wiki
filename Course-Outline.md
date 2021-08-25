@@ -29,12 +29,11 @@ Introduction to the class and all the engineering that you will learn.
 ### 2.0 - Modules
 A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as they relate to modules.
 
-- 2.1: Module Ecosystem and Workflow
-- 2.2: Adding and Upgrading Dependencies
-- 2.3: Module Mirrors and Checksum Database
-- 2.4: Privacy and Durability
-- 2.5: Vendoring
-- 2.6: MVS Algorithm
+- 2.1: Adding and Upgrading Dependencies
+- 2.2: Module Mirrors and Checksum Database
+- 2.3: Privacy and Durability
+- 2.4: Vendoring
+- 2.5: MVS Algorithm
 
 ### 3.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
