@@ -66,51 +66,34 @@ We begin to build the service with a focus on a clean startup and shutdown. This
 ### 6.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
 
-- App/Handlers Package
-  - Basic Structure of an HTTP Router
-  - Add a Readiness Handler
-  - Add a Liveness Handler Providing Application Information
-- Zarf Layer
-  - Configure Kubernetes for Probing
-- K8s
-  - Build and Run the Service
+- 6.1: Basic Structure of an HTTP Router
+- 6.2: Add a Readiness Handler
+- 6.3: Add a Liveness Handler Providing Application Information
 
 ### 7.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic into the processing of requests. It also allows for more consistency in the handling of requests.
 
-- Foundation/Web Package
-  - Custom Router
-  - Custom Handler Function
-  - Middleware Support
-  - Sending Responses
-- K8s
-  - Build and Run the Service
+- 7.1: Custom Router
+- 7.2: Custom Handler Function
+- 7.3: Middleware Support
+- 7.4: Sending Responses
 
 ### 8.0 - Middleware
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
-- Business/Mid Package
-  - Logging
-  - Error Handling
-    - Understanding what Error Handling Means
-    - Declaring Custom Error Types
-    - Consistent Handling and Response
-  - Panic Handling
-  - Metrics
-- K8s
-  - Build and Run the Service
+- 8.1: Logging
+- 8.2: Error Handling
+    - 8.2.1: Understanding what Error Handling Means
+    - 8.2.2: Declaring Custom Error Types
+    - 8.2.3: Consistent Handling and Response
+- 8.3: Panic Handling
+- 8.4: Metrics
 
 ### 9.0 - Debug Handler Support
 We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
 
-- Foundation/Web Package
-  - Support for Adding Routes Under Debug
-- App/Handlers Package
-  - Reroute Readiness and Liveness Under Debug
-- Zarf Layer
-  - Configure Kubernetes for New Ports
-- K8s
-  - Build and Run the Service
+- 9.1: Support for Adding Routes Under Debug
+- 9.2: Reroute Readiness and Liveness Under Debug
 
 ### 10.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
