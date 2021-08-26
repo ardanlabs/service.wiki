@@ -61,7 +61,6 @@ We begin to build the service with a focus on a clean startup and shutdown. This
 - 5.2: Configuration Support
 - 5.3: Debugging / Metrics Support
 - 5.4: Shutdown Signaling and Load Shedding
-- 5.5: K8s Build and Run the Service
 
 ### 6.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
