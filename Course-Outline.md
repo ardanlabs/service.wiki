@@ -97,96 +97,61 @@ We make changes to the web framework to have the option to add handlers to both 
 ### 10.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
-- Understanding JWT
-- Admin Tooling
-  - Private/Public Key Generation
-  - Token Generation
-  - Token Signature Validation
+- 10.0: Understanding JWT
+- 10.1: Private/Public Key Generation
+- 10.2: Token Generation
+- 10.3: Token Signature Validation
 
 ### 11.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
  
-- Business/Auth Package
-  - Token Generation
-  - Token Validation
-- Foundation/Keystore Package
-  - Implementation of an In-Memory Key Store
-- Business/Mid Package
-  - Authentication Middleware
-  - Authorization Middleware
-- App/Main Package
-  - Add Auth to Application Startup
-- App/Handlers Package
-  - Integrate Auth Middleware to a Route
-- K8s
-  - Build and Run the Service
+- 11.1: Auth Package
+- 11.2: Implementation of an In-Memory Key Store
+- 11.3: Middleware
 
 ### 12.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
-- Zarf Layer
-  - Kubernetes Support for Postgres
-- Foundation/Database Package
-  - SQLx Database Connectivity
-  - Checking Database Status
-- App/Main Package
-  - Add Database to Application Startup
-  - Update Readiness Handler to Perform DB Checks
-- K8s
-  - Build and Run the Service
+- 12.1: Kubernetes Support for Postgres
+- 12.2: Using Sqlx
+- 12.3: Update Readiness Handler to Perform DB Checks
 
 ### 13.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
 
-- Business/Data/Schema Package
-  - Maintaining Database Schemas
-  - Application Schema Migrations
-  - Seeding Data
+- 13.1: Maintaining Database Schemas
+- 13.2: Seeding Data
 
 ### 14.0 - Business CRUD Packages
 We add the user business package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
 
-- Business/Data/User Package
-  - Design Philosophies, Policies, and Guidelines
-  - Write Create, Update, Delete, and Query API
-- Foundation/Database Package
-  - Query Support Functions
+- 14.1: Design Philosophies, Policies, and Guidelines
+- 14.2: Query Support Functions
+- 14.3: Write Create, Update, Delete, and Query API
 
 ### 15.0 - Business CRUD Testing
 We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
 
-- Foundation/Docker Package
-  - Support for Starting and Stopping Containers
-- Business/Data/Tests Package
-  - Support for Starting and Stopping a Unit Test
-- Business/Data/User Package
-  - Write Unit Tests
+- 15.1: Support for Starting and Stopping Containers
+- 15.2: Support for Starting and Stopping a Unit Test
+- 15.3: Write Unit Tests
 
 ### 16.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
-- App/Handlers Package
-  - Writing User Web Handlers
-  - Binding User Web Handlers
-- Business/Data/Tests Package
-  - Support for Starting and Stopping an Integration Test
-- App/Tests Package
-  - Write Integration Tests for Users
+- 16.1: Writing User Web Handlers
+- 16.2: Support for Starting and Stopping an Integration Test
+- 16.3: Write Integration Tests for Users
 
 ### 17.0 - Open Telemetry
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- Foundation/Web Package
-  - Integrate OTEL Web Handler into the Framework
-- App/Main Package
-  - Create A Zipkin Exporter
-  - Configure OTEL for Zipkin
-  - Configure OTEL with Important Settings
-- Apply Trace Code
-  - Add Tracing Calls Inside Functions to Trace
+- 17.1: Integrate OTEL Web Handler into the Framework
+- 17.2: Integrate Zipkin
+- 17.3: Add Tracing Calls Inside Functions to Trace
 
-### 18.0 - Running The Entire Project
-We perform a final systems test that everything is working.
+### 18.0 - Review Service Project
+Review service project and get it running
 
 - Running and Executing Endpoints
 - Running Load on the System
