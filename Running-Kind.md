@@ -121,22 +121,14 @@ kubectl rollout restart deployment sales-pod
 
 ### Seed Database
 
-You are now ready to test if the system is operational. You must seed the database just like when working in your development environment. Since the database port is not exposed, the admin tool has been added to the sales-api container to run the seed command.
-
-Get information about the pod. You need the pod name.
+You are now ready to test if the system is operational. The sales-api service will migrate and seed the databse on startup. If you want to manually migrate or seed the database, you can use these two commands.
 
 ```
-$ make kind-shell
-
-kubectl exec -it $(POD_NAME) --container app -- /bin/sh
+$ make migrate
+$ make seed
 ```
 
-Now run the `migrate` command to structure the database and `seed` to populate it with data.
-
-```
-$ ./admin --db-disable-tls=1 migrate
-$ ./admin --db-disable-tls=1 seed
-```
+The call to `seed` will call `migrate` first.
 
 ### Authenticated Requests
 
