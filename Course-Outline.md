@@ -57,10 +57,11 @@ We begin coding the service and focus on the things you need engineering answers
 ### 5.0 - Initial Service Design
 We begin to build the service with a focus on a clean startup and shutdown. This includes introducing logging, configuration, and running in K8s.
 
-- 5.1: Logging Support
-- 5.2: Configuration Support
-- 5.3: Debugging / Metrics Support
-- 5.4: Shutdown Signaling and Load Shedding
+- 5.1: Prepare Project
+- 5.2: Logging Support
+- 5.3: Configuration Support
+- 5.4: Debugging / Metrics Support
+- 5.5: Shutdown Signaling and Load Shedding
 
 ### 6.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
