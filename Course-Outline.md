@@ -83,71 +83,65 @@ We add middleware functions for business-level logic that needs to be injected i
 - 7.3: Panic Handling
 - 7.4: Metrics
 
-### 8.0 - Debug Handler Support
-We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
-
-- 8.1: Support for Adding Routes Under Debug
-- 8.2: Reroute Readiness and Liveness Under Debug
-
-### 9.0 - JSON Web Tokens (JWT)
+### 8.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
-- 9.0: Understanding JWT
-- 9.1: Private/Public Key Generation
-- 9.2: Token Generation
-- 9.3: Token Signature Validation
+- 8.0: Understanding JWT
+- 8.1: Private/Public Key Generation
+- 8.2: Token Generation
+- 8.3: Token Signature Validation
 
-### 10.0 - Authentication / Authorization
+### 9.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
  
-- 10.1: Auth Package
-- 10.2: Implementation of an In-Memory Key Store
-- 10.3: Middleware
+- 9.1: Auth Package
+- 9.2: Implementation of an In-Memory Key Store
+- 9.3: Middleware
 
-### 11.0 - Database Support
+### 10.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
-- 11.1: Kubernetes Support for Postgres
-- 11.2: Using Sqlx
-- 11.3: Update Readiness Handler to Perform DB Checks
+- 10.1: Kubernetes Support for Postgres
+- 10.2: Using Sqlx
+- 10.3: Update Readiness Handler to Perform DB Checks
 
-### 12.0 - Database Migrations and Seeding
+### 11.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
 
-- 12.1: Maintaining Database Schemas
-- 12.2: Seeding Data
+- 11.1: Maintaining Database Schemas
+- 11.2: Seeding Data
 
-### 13.0 - Business CRUD Packages
-We add the user business package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
+### 12.0 - Business Data Packages
+We add the user business data package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
 
-- 13.1: Design Philosophies, Policies, and Guidelines
-- 13.2: Query Support Functions
-- 13.3: Write Create, Update, Delete, and Query API
+- 12.1: Design Philosophies, Policies, and Guidelines
+- 12.2: Query Support Functions
+- 12.3: Write Create, Update, Delete, and Query API
 
-### 14.0 - Business CRUD Testing
+### 13.0 - Business Data Testing
 We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
 
-- 14.1: Support for Starting and Stopping Containers
-- 14.2: Support for Starting and Stopping a Unit Test
-- 14.3: Write Unit Tests
+- 13.1: Support for Starting and Stopping Containers
+- 13.2: Support for Starting and Stopping a Unit Test
+- 13.3: Write Unit Tests
 
-### 15.0 - REST API
+### 14.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
-- 15.1: Writing User Web Handlers
-- 15.2: Support for Starting and Stopping an Integration Test
-- 15.3: Write Integration Tests for Users
+- 14.1: Writing User Web Handlers
+- 14.2: Support for Starting and Stopping an Integration Test
+- 14.3: Write Integration Tests for Users
 
-### 16.0 - Open Telemetry
+### 15.0 - Open Telemetry
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 16.1: Integrate OTEL Web Handler into the Framework
-- 16.2: Integrate Zipkin
-- 16.3: Add Tracing Calls Inside Functions to Trace
+- 15.1: Integrate OTEL Web Handler into the Framework
+- 15.2: Integrate Zipkin
+- 15.3: Add Tracing Calls Inside Functions to Trace
 
-### 17.0 - Review Service Project
+### 16.0 - Review Service Project
 Review service project and get it running
 
-- 17.1: Running and Executing Endpoints
-- 17.2: Running Load on the System
-- 17.3: Checking Zipkin for Traces
+- 16.1: Running and Executing Endpoints
+- 16.2: Running Load on the System
+- 16.3: Checking Zipkin for Traces
