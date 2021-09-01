@@ -48,112 +48,107 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
   - 3.4.3: Core K8s Configuration
   - 3.4.4: K8s Quotas / Patching
 
-### 4.0 - Project Setup
-We begin coding the service and focus on the things you need engineering answers for as you begin. We end with a service that can start and shutdown properly.
-
-- 4.1: Introduction
-- 4.2: Project Layers, Policies, and Guidelines
-
-### 5.0 - Initial Service Design
+### 4.0 - Initial Service Design
 We begin to build the service with a focus on a clean startup and shutdown. This includes introducing logging, configuration, and running in K8s.
 
-- 5.1: Prepare Project
-- 5.2: Logging Support
-- 5.3: Configuration Support
-- 5.4: Debugging / Metrics Support
-- 5.5: Shutdown Signaling and Load Shedding
+- 4.1: Project Layers, Policies, and Guidelines
+- 4.2: Prepare Project
+- 4.3: Logging Support
+- 4.4: Configuration Support
+- 4.5: Debugging / Metrics Support
+- 4.6: Shutdown Signaling and Load Shedding
 
-### 6.0 - HTTP Routing Basics
+### 5.0 - HTTP Routing Basics
 We introduce an HTTP router for handling the application request traffic. We learn the concepts of routing and program the use of a router into the project. We configure Kubernetes to run readiness and liveness probes. We capture K8s information in environment variables and finalize the code for the web handlers.
 
-- 6.1: Basic Structure of an HTTP Router
-- 6.2: Add a Readiness Handler
-- 6.3: Add a Liveness Handler Providing Application Information
+- 5.1: Basic Structure of an HTTP Router
+- 5.2: Add a Readiness Handler
+- 5.3: Add a Liveness Handler Providing Application Information
 
-### 7.0 - Web Framework
+### 6.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic into the processing of requests. It also allows for more consistency in the handling of requests.
 
-- 7.1: Custom Router
-- 7.2: Custom Handler Function
-- 7.3: Middleware Support
-- 7.4: Sending Responses
+- 6.1: Custom Router
+- 6.2: Custom Handler Function
+- 6.3: Middleware Support
+- 6.4: Sending Responses
 
-### 8.0 - Middleware
+### 7.0 - Middleware
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
-- 8.1: Logging
-- 8.2: Error Handling
-    - 8.2.1: Understanding what Error Handling Means
-    - 8.2.2: Declaring Custom Error Types
-    - 8.2.3: Consistent Handling and Response
-- 8.3: Panic Handling
-- 8.4: Metrics
+- 7.1: Logging
+- 7.2: Error Handling
+    - 7.2.1: Understanding what Error Handling Means
+    - 7.2.2: Declaring Custom Error Types
+    - 7.2.3: Consistent Handling and Response
+- 7.3: Panic Handling
+- 7.4: Metrics
 
-### 9.0 - Debug Handler Support
+### 8.0 - Debug Handler Support
 We make changes to the web framework to have the option to add handlers to both the application router and the debug router. Then we move the readiness and liveness handlers to the debug router.
 
-- 9.1: Support for Adding Routes Under Debug
-- 9.2: Reroute Readiness and Liveness Under Debug
+- 8.1: Support for Adding Routes Under Debug
+- 8.2: Reroute Readiness and Liveness Under Debug
 
-### 10.0 - JSON Web Tokens (JWT)
+### 9.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
-- 10.0: Understanding JWT
-- 10.1: Private/Public Key Generation
-- 10.2: Token Generation
-- 10.3: Token Signature Validation
+- 9.0: Understanding JWT
+- 9.1: Private/Public Key Generation
+- 9.2: Token Generation
+- 9.3: Token Signature Validation
 
-### 11.0 - Authentication / Authorization
+### 10.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
  
-- 11.1: Auth Package
-- 11.2: Implementation of an In-Memory Key Store
-- 11.3: Middleware
+- 10.1: Auth Package
+- 10.2: Implementation of an In-Memory Key Store
+- 10.3: Middleware
 
-### 12.0 - Database Support
+### 11.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
-- 12.1: Kubernetes Support for Postgres
-- 12.2: Using Sqlx
-- 12.3: Update Readiness Handler to Perform DB Checks
+- 11.1: Kubernetes Support for Postgres
+- 11.2: Using Sqlx
+- 11.3: Update Readiness Handler to Perform DB Checks
 
-### 13.0 - Database Migrations and Seeding
+### 12.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
 
-- 13.1: Maintaining Database Schemas
-- 13.2: Seeding Data
+- 12.1: Maintaining Database Schemas
+- 12.2: Seeding Data
 
-### 14.0 - Business CRUD Packages
+### 13.0 - Business CRUD Packages
 We add the user business package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
 
-- 14.1: Design Philosophies, Policies, and Guidelines
-- 14.2: Query Support Functions
-- 14.3: Write Create, Update, Delete, and Query API
+- 13.1: Design Philosophies, Policies, and Guidelines
+- 13.2: Query Support Functions
+- 13.3: Write Create, Update, Delete, and Query API
 
-### 15.0 - Business CRUD Testing
+### 14.0 - Business CRUD Testing
 We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
 
-- 15.1: Support for Starting and Stopping Containers
-- 15.2: Support for Starting and Stopping a Unit Test
-- 15.3: Write Unit Tests
+- 14.1: Support for Starting and Stopping Containers
+- 14.2: Support for Starting and Stopping a Unit Test
+- 14.3: Write Unit Tests
 
-### 16.0 - REST API
+### 15.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
-- 16.1: Writing User Web Handlers
-- 16.2: Support for Starting and Stopping an Integration Test
-- 16.3: Write Integration Tests for Users
+- 15.1: Writing User Web Handlers
+- 15.2: Support for Starting and Stopping an Integration Test
+- 15.3: Write Integration Tests for Users
 
-### 17.0 - Open Telemetry
+### 16.0 - Open Telemetry
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 17.1: Integrate OTEL Web Handler into the Framework
-- 17.2: Integrate Zipkin
-- 17.3: Add Tracing Calls Inside Functions to Trace
+- 16.1: Integrate OTEL Web Handler into the Framework
+- 16.2: Integrate Zipkin
+- 16.3: Add Tracing Calls Inside Functions to Trace
 
-### 18.0 - Review Service Project
+### 17.0 - Review Service Project
 Review service project and get it running
 
-- Running and Executing Endpoints
-- Running Load on the System
-- Checking Zipkin for Traces
+- 17.1: Running and Executing Endpoints
+- 17.2: Running Load on the System
+- 17.3: Checking Zipkin for Traces
