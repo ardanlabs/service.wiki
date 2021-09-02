@@ -76,12 +76,13 @@ We build out our own router by extending an existing one. This gives us a framew
 We add middleware functions for business-level logic that needs to be injected into the processing of requests.
 
 - 7.1: Logging
-- 7.2: Error Handling
-    - 7.2.1: Understanding what Error Handling Means
-    - 7.2.2: Declaring Custom Error Types
-    - 7.2.3: Consistent Handling and Response
-- 7.3: Panic Handling
-- 7.4: Metrics
+- 7.2: Request Context
+- 7.3: Error Handling
+    - 7.3.1: Understanding what Error Handling Means
+    - 7.3.2: Declaring Custom Error Types
+    - 7.3.3: Consistent Handling and Response
+- 7.4: Panic Handling
+- 7.5: Metrics
 
 ### 8.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
