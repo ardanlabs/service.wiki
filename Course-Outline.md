@@ -87,10 +87,10 @@ We add middleware functions for business-level logic that needs to be injected i
 ### 8.0 - JSON Web Tokens (JWT)
 We gain an understanding of how JWT's work and their shortcomings.
 
-- 8.0: Understanding JWT
-- 8.1: Private/Public Key Generation
-- 8.2: Token Generation
-- 8.3: Token Signature Validation
+- 8.1: Understanding JWT
+- 8.2: Private/Public Key Generation
+- 8.3: Token Generation
+- 8.4: Token Signature Validation
 
 ### 9.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a small auth package that provides support for generating and validating tokens. We also implement our own in-memory key store. Then we integrate the packages into the application and test things are working.
