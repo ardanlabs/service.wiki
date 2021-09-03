@@ -98,6 +98,7 @@ We integrate authentication and authorization support into the project by develo
 - 9.1: Auth Package
 - 9.2: Implementation of an In-Memory Key Store
 - 9.3: Middleware
+- 9.4: Auth Unit Test
 
 ### 10.0 - Database Support
 We add a Postgres database to our K8s deployment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
