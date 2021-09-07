@@ -112,6 +112,7 @@ We define our schema and provide support for migration schema changes over time.
 
 - 11.1: Maintaining Database Schemas
 - 11.2: Seeding Data
+- 11.3: Init Containers
 
 ### 12.0 - Business Data Packages
 We add the user business data package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
