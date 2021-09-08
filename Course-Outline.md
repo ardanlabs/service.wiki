@@ -115,35 +115,31 @@ We define our schema and provide support for migration schema changes over time.
 - 11.3: Init Containers
 
 ### 12.0 - Business Packages
-We add the user business data package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
+We talk about the business packages that will exist in both the core and data layers. Then we add the user store package for managing users in the database. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of data store APIs. Finally, we add docker and unit testing support for writing tests against a live database and write the actual user package tests.
 
 - 12.1: Design Philosophies, Policies, and Guidelines
 - 12.2: Write Data Create, Update, Delete, and Query API
+- 12.3: Support for Starting and Stopping Containers
+- 12.4: Support for Starting and Stopping a Unit Test
+- 12.5: Write Unit Tests
 
-### 13.0 - Business Data Testing
-We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
-
-- 13.1: Support for Starting and Stopping Containers
-- 13.2: Support for Starting and Stopping a Unit Test
-- 13.3: Write Unit Tests
-
-### 14.0 - REST API
+### 13.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
-- 14.1: Writing User Web Handlers
-- 14.2: Support for Starting and Stopping an Integration Test
-- 14.3: Write Integration Tests for Users
+- 13.1: Writing User Web Handlers
+- 13.2: Support for Starting and Stopping an Integration Test
+- 13.3: Write Integration Tests for Users
 
-### 15.0 - Open Telemetry
+### 14.0 - Open Telemetry
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 15.1: Integrate OTEL Web Handler into the Framework
-- 15.2: Integrate Zipkin
-- 15.3: Add Tracing Calls Inside Functions to Trace
+- 14.1: Integrate OTEL Web Handler into the Framework
+- 14.2: Integrate Zipkin
+- 14.3: Add Tracing Calls Inside Functions to Trace
 
-### 16.0 - Review Service Project
+### 15.0 - Review Service Project
 Review service project and get it running
 
-- 16.1: Running and Executing Endpoints
-- 16.2: Running Load on the System
-- 16.3: Checking Zipkin for Traces
+- 15.1: Running and Executing Endpoints
+- 15.2: Running Load on the System
+- 15.3: Checking Zipkin for Traces
