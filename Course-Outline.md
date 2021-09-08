@@ -118,8 +118,7 @@ We define our schema and provide support for migration schema changes over time.
 We add the user business data package for managing users in the system. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of API's. We also add some enhancements to the database package.
 
 - 12.1: Design Philosophies, Policies, and Guidelines
-- 12.2: Query Support Functions
-- 12.3: Write Create, Update, Delete, and Query API
+- 12.2: Write Create, Update, Delete, and Query API
 
 ### 13.0 - Business Data Testing
 We add docker and unit testing support for writing tests against a live database. Then we write the actual user package tests.
