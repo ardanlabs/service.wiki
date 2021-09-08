@@ -108,7 +108,7 @@ We add a Postgres database to our K8s deployment. Then we write a small database
 - 10.3: Update Readiness Handler to Perform DB Checks
 
 ### 11.0 - Database Migrations and Seeding
-We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database.
+We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. FInally, we add support in Kubernetes to run the migration and seeding on POD startup.
 
 - 11.1: Maintaining Database Schemas
 - 11.2: Seeding Data
