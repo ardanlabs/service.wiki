@@ -118,10 +118,11 @@ We define our schema and provide support for migration schema changes over time.
 We talk about the business packages that will exist in both the core and data layers. Then we add the user store package for managing users in the database. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of data store APIs. Finally, we add docker and unit testing support for writing tests against a live database and write the actual user package tests.
 
 - 12.1: Design Philosophies, Policies, and Guidelines
-- 12.2: Create, Update, Delete, and Query Data Layer APIs
+- 12.2: User CRUD Data Business Package
 - 12.3: Support for Starting and Stopping Containers
 - 12.4: Support for Starting and Stopping a Unit Test
-- 12.5: Write Unit Tests
+- 12.5: Write User CRUD Data Unit Tests
+- 12.6: User Core Business Package
 
 ### 13.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
