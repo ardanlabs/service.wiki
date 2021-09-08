@@ -119,8 +119,9 @@ We talk about the business packages that will exist in both the core and data la
 
 - 12.1: Design Philosophies, Policies, and Guidelines
 - 12.2: User Data Models and API Precision
-- 12.3: User CRUD Data Business Package APIs
-- 12.4: User Core Business Package APIs
+- 12.3: Data Model Validation
+- 12.4: User CRUD Data Business Package APIs
+- 12.5: User Core Business Package APIs
 
 ### 13.0 - Testing Data Business Packages
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
