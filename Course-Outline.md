@@ -150,3 +150,7 @@ Review service project and get it running
 - 16.1: Running and Executing Endpoints
 - 16.2: Running Load on the System
 - 16.3: Checking Zipkin for Traces
+
+### 17.0 - Enhancements
+- 17.1: Handling Log Sync on Error
+- 17.2: Removing DB Driver Types
