@@ -148,9 +148,8 @@ We add tracing to the project by integrating Open Telemetry and Zipkin.
 ### 16.0 - Review Service Project
 Review service project and get it running
 
-- 16.1: Running and Executing Endpoints
-- 16.2: Running Load on the System
-- 16.3: Checking Zipkin for Traces
+- 16.1: Check For Dependcy Upgrades
+- 16.2: Rebuild and Run the Project
 
 ### 17.0 - Beyond The Branch
 Changes to the project since the filming of this course.
