@@ -8,7 +8,7 @@ From the beginning of the course, you will pair-program with your instructor Bil
 
 With each new feature that is added to the service, you will learn how to deploy and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repository for personal access and review.
 
-The class repo can be found [here](https://github.com/ardanlabs/service3-video) and is tagged for each section of the course outline where code is pushed.
+The [Class Repo](https://github.com/ardanlabs/service3-video) contains the code that is written in the class and is tagged for each section of the course outline where code is pushed.
 
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
