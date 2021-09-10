@@ -10,7 +10,7 @@ With each new feature that is added to the service, you will learn how to deploy
 
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
-## Ultimate Service 3.0 - Live Training Course Curriculum
+## Ultimate Service 3.0 - Course Curriculum
 
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
