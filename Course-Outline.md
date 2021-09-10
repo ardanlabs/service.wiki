@@ -152,6 +152,8 @@ Review service project and get it running
 - 16.3: Checking Zipkin for Traces
 
 ### 17.0 - Beyond The Branch
+Changes to the project since the filming of this course.
+
 - 17.1: Introduction
 - 17.2: Handling Log Sync on Error
 - 17.3: Removing DB Driver Types
