@@ -8,11 +8,17 @@ From the beginning of the course, you will pair-program with your instructor Bil
 
 With each new feature that is added to the service, you will learn how to deploy and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repository for personal access and review.
 
-The [Class Repo](https://github.com/ardanlabs/service3-video) contains the code that is written in the class and is tagged for each section of the course outline where code is pushed.
-
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
 ## Ultimate Service 3.0 - Course Curriculum
+
+This branch of code in this repo denotes the code that was used in the filming of the video course.
+
+https://github.com/ardanlabs/service/tree/UltimateService3
+
+The repo contains the code that was written in the filming of the video course and is tagged for each section of the course outline where code is pushed.
+
+https://github.com/ardanlabs/service3-video
 
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
