@@ -10,14 +10,6 @@ With each new feature that is added to the service, you will learn how to deploy
 
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
-## Ultimate Service 2.0 - Video Class Repo Branch
-
-If you are watching the Ultimate Service 2.0 video on the ArdanLabs education site, please use this branch in the repo.
-
-https://github.com/ardanlabs/service/tree/class
-
-This branch represents the code that is explained. _I will be going back into the studio in April 2021 to record the video for Ultimate Service 3.0._
-
 ## Ultimate Service 3.0 - Live Training Course Curriculum
 
 ### 1.0 - Introduction
