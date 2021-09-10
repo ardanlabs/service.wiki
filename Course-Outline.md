@@ -141,8 +141,9 @@ We add the web handlers for the new user CRUD support. We also write integration
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
 - 15.1: Integrate OTEL Web Handler into the Framework
-- 15.2: Integrate Zipkin
-- 15.3: Add Tracing Calls Inside Functions to Trace
+- 15.2: Integrate OTEL into Service Startup
+- 15.3: Add Zipkin into POD
+- 15.4: Add Tracing Calls Inside Functions to Trace
 
 ### 16.0 - Review Service Project
 Review service project and get it running
