@@ -9,6 +9,28 @@ This project should not be considered a web framework. Coding is a discovery pro
 * Deployment and Operations - Engineering decisions about local and production environments. Management of such environments and integrations with continuous deployment or integration systems. This project uses CircleCI for CI and Kubernetes for the compute environment.
 * Observability - Engineering decisions with the observability of logging, metrics, and tracing. Where the data is stored and how it is accessed. What kind of information will be gathered and maintained. OpenTelemetry has been chosen for tracing and the use of the expvar package for metrics.
 
+## Design Philosophy, Review, and Culture
+
+This class tries to teach to these core design philosophies, review practices, and culture.
+
+**There are three core design philosophies that drive every guideline:**
+
+* Don’t make things easy to do, make things easy to understand.
+* Every encapsulation must define a new and precise semantic.
+* Engineer with clear and obvious layers of concern and purpose.
+
+**There are three core reviews that must be performed with each change:**
+
+* Can this change be maintained, managed, and debugged by the team?
+* Is this change the minimal code needed right now to solve the problem?
+* Does this change violate any style or project guidelines?
+
+**There are three core aspects of a team’s culture that should be cultivated:**
+
+* Uncertainty is not a license to guess, but a directive to stop and learn more.
+* Don’t focus on reuse, focus on constant review and refactoring.
+* Be open to discussion and pivot as new things are learned and discovered.
+
 ## Features
 
 This project contains the following features:
