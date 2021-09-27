@@ -157,3 +157,6 @@ Changes to the project since the filming of this course.
 - 17.1: Introduction
 - 17.2: Handling Log Sync on Error
 - 17.3: Removing DB Driver Types
+- 17.4: New POD for Zipkin
+- 17.5: v1 for Business/Web
+- 17.6: Data and Core Changes
