@@ -2,6 +2,9 @@
 
 The following items are required to build and run the services associated with the project.
 
+### Golang
+The minimum supported version of Go is `1.17`. To upgrade your installation of Go, see the [documentation](https://golang.org/doc/install).
+
 ### Docker
 This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/).
 
