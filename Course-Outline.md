@@ -154,14 +154,14 @@ Review service project and get it running
 ### 17.0 - Beyond The Branch
 Changes to the project since the filming of this course.
 
-- 17.1  : Introduction
-- 17.2  : Handling Log Sync on Error
-- 17.3  : Removing DB Driver Types
-- 17.4  : New POD for Zipkin
-- 17.5  : v1 for Business/Web
-- 17.6  : Data and Core Changes
-- 17.7  : Unique Error Variables in Core
-- 17.8  : Remove Cause Function for StdLib
-- 17.9  : Better Support to Dump Logs with Tests
-- 17.10 : Run a Single DB Instance per Unit Test
-- 17.11 : Core Level Database Transaction Support
+- 17.1: Introduction
+- 17.2: Handling Log Sync on Error
+- 17.3: Removing DB Driver Types
+- 17.4: New POD for Zipkin
+- 17.5: v1 for Business/Web
+- 17.6: Data and Core Changes
+- 17.7: Unique Error Variables in Core
+- 17.8: Remove Cause Function for StdLib
+- 17.9: Better Support to Dump Logs with Tests
+- 17.10: Run a Single DB Instance per Unit Test
+- 17.11: Core Level Database Transaction Support
