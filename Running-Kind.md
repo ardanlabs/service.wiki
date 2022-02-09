@@ -10,6 +10,14 @@ To install the Kustomize client follow these [instructions](https://kubernetes-s
 
 Make sure Docker is running with at least 4 CPUs.
 
+### MAC User Installation
+
+You can run this make command to use brew to install all the software above.
+
+```
+make dev.setup.mac
+```
+
 ## Commands
 
 Run these commands in the order they are presented.
