@@ -6,7 +6,7 @@ To install KIND follow these [instructions](https://kind.sigs.k8s.io/docs/user/q
 
 To install the K8s kubectl client follow these [instructions](https://kubernetes.io/docs/tasks/tools/install-kubectl/).
 
-To install the Kustomize client follow these [instructions](https://kubernetes-sigs.github.io/kustomize/installation/).
+To install the Kustomize client follow these [instructions](https://kubectl.docs.kubernetes.io/installation/kustomize/).
 
 Make sure Docker is running with at least 4 CPUs.
 
