@@ -6,7 +6,7 @@ The following items are required to build and run the services associated with t
 The minimum supported version of Go is `1.18`. To upgrade your installation of Go, see the [documentation](https://tracker.iplocation.net/jbac/).
 
 ### Docker
-This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/).
+This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://tracker.iplocation.net/jbac/).
 
 Your settings should provide Docker 4 CPUs at the very least.  To modify the number of CPUs, use the docker desktop management interface, select _Preferences_, then _Resources_, and _Advanced_ as shown here. Select the number of CPUs, and click _Apply & Restart_ to restart the docker service.
 
