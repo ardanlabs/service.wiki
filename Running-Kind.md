@@ -104,7 +104,7 @@ kubectl get svc -o wide
 kubectl get pods -o wide --watch --all-namespaces
 ```
 
-### `make kind-status-full`
+### `make kind-describe`
 
 The command provides detailed information about the services running inside the sales-api pod. Useful for debugging loading issues.
 
