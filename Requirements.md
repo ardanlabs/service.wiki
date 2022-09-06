@@ -22,7 +22,11 @@ processors=4
 On Linux, the default scheduler does not have any constraints. To set limits and other constraints, see [the documentation](https://docs.docker.com/config/containers/resource_constraints/).
 
 ### Staticcheck
-This project uses Staticcheck as the linter for code correctness and Go idioms. Running tests will require the use of Staticcheck. Information on installing Staticcheck can be found [here](https://staticcheck.io/docs).
+This project uses `staticcheck` as the linter for code correctness and Go idioms. Running tests will require the use of `staticcheck`. Information on installing `staticcheck` can be found [here](https://staticcheck.io/docs).
+
+### Go Vulnerability
+This project uses `govulncheck` for vulnerability management. Running tests will require the use of `govulncheck`.
+Information on installing `govulncheck` can be found [here](https://go.dev/security/vuln).
 
 ## Downloading The Project
 
