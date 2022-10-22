@@ -40,6 +40,7 @@ This project contains the following features:
 * Minimal web service application framework.
 * Middleware integration.
 * Database support using Postgres.
+* Secret support using Hashicorp Vault.
 * CRUD based pattern.
 * Role-based access control (RBAC).
 * Account signup and user management.
@@ -47,7 +48,7 @@ This project contains the following features:
 * Integration with OpenTelemetry for enterprise-level observability.
 * Testing patterns.
 * Use of Docker, Docker Compose, and Makefiles.
-* Vendoring dependencies with Modules, requires Go 1.12 or higher.
+* Vendoring dependencies with Modules, requires Go 1.18 or higher.
 * Continuous deployment pipeline.
 * Integration with CircleCI for enterprise-level CI/CD.
 
@@ -70,5 +71,6 @@ The following services are used within the scope of the project.
 
 ### External Services
 
+* **vault** : System used to manage private/public keys.
 * **postgres** : Database used to store users, products, and sales.
 * **zipkin** : System used to collect and query application traces.
