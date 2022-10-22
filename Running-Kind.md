@@ -10,12 +10,24 @@ To install the Kustomize client follow these [instructions](https://kubectl.docs
 
 Make sure Docker is running with at least 4 CPUs.
 
-### MAC User Installation
+We also use Hashicorp's Vault product for secrets.
+
+To instll the Vault client follow these [instructions](https://developer.hashicorp.com/vault/docs/install).
+
+### User Installation
 
 You can run this make command to use brew to install all the software above.
 
 ```
 make dev.setup.mac
+```
+
+### Image Installation
+
+You can run this make command to use docker pull to download all the images.
+
+```
+make dev.docker
 ```
 
 ## Commands
