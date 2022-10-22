@@ -48,7 +48,7 @@ This command will start the cluster via Docker. It assigns the name `ardan-start
 $ make kind-up
 
 kind create cluster \
-	--image kindest/node:v1.21.1@sha256:69860bda5563ac81e3c0057d654b5253219618a22ec3a346306239bba8cfa1a6 \
+	--image kindest/node:v1.25.2@sha256:9be91e9e9cdf116809841fc77ebdb8845443c4c72fe5218f3ae9eb57fdb4bace \
 	--name ardan-starter-cluster \
 	--config zarf/k8s/kind/kind-config.yaml
 kubectl config set-context --current --namespace=sales-system
@@ -71,8 +71,11 @@ This command loads the `sales-api` and `metrics` containers into the k8s environ
 ```
 $ make kind-load
 
-kind load docker-image sales-api-amd64:1.0 --name ardan-starter-cluster
-kind load docker-image metrics-amd64:1.0 --name ardan-starter-cluster
+kind load docker-image sales-api-amd64:$(VERSION) --name ardan-starter-cluster
+kind load docker-image metrics-amd64:$(VERSION) --name ardan-starter-cluster
+kind load docker-image postgres:14-alpine --name ardan-starter-cluster
+kind load docker-image hashicorp/vault:1.12 --name ardan-starter-cluster
+kind load docker-image openzipkin/zipkin:2.23 --name ardan-starter-cluster
 ```
 
 ### `make kind-apply`
@@ -84,6 +87,10 @@ $ make kind-apply
 
 kustomize build zarf/k8s/kind/database-pod | kubectl apply -f -
 kubectl wait --namespace=database-system --timeout=120s --for=condition=Available deployment/database-pod
+kustomize build zarf/k8s/kind/vault-pod | kubectl apply -f -
+kubectl wait --namespace=vault-system --timeout=120s --for=condition=Available deployment/vault-pod
+kustomize build zarf/k8s/kind/zipkin-pod | kubectl apply -f -
+kubectl wait --namespace=zipkin-system --timeout=120s --for=condition=Available deployment/zipkin-pod
 kustomize build zarf/k8s/kind/sales-pod | kubectl apply -f -
 ```
 
