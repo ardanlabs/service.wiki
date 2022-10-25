@@ -122,11 +122,12 @@ We define our schema and provide support for migration schema changes over time.
 - 12.3: Add Init Containers to Automate Migrations
 
 ### 13.0 - Business Packages
-We talk about the business packages that will exist in the core layer. Then we add the data and core user packages for managing users in the database. We provide support for adding, updating, and deleting users plus talk about all the engineering decisions that go into these types of CRUD based APIs.
+We talk about the business packages that will exist in the core layer. Then we add the core user and storage packages for managing users in the database. We provide support for adding, updating, deleting, retrieving, and caching users plus talk about all the engineering decisions that go into these types of CRUD based APIs.
 
 - 13.1: Design Philosophies, Policies, and Guidelines
-- 13.2: Business Data Package Design
-- 13.3: Business Core Package Design
+- 13.2: Core Business Package Design
+- 13.3: Store Database Package Design
+- 13.4: Store Cache Package Design
 
 ### 14.0 - Testing Data Business Packages
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
