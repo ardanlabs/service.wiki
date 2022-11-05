@@ -12,11 +12,11 @@ _For further class information, please see the **[Class Schedule](https://www.ev
 
 ## Course Curriculum
 
-This branch of code in this repo denotes the code that was used in the filming of the video course.
+This branch of code in this repo denotes the code that was used in the filming of the 3.0 video course.
 
 https://github.com/ardanlabs/service/tree/service3
 
-The repo contains the code that was written in the filming of the video course and is tagged for each section of the course outline where code is pushed.
+The repo contains the code that was written in the filming of the 3.0 video course and is tagged for each section of the course outline where code is pushed.
 
 https://github.com/ardanlabs/service3-video
 
