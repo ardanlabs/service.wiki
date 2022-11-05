@@ -1,6 +1,6 @@
 <img src="https://www.ardanlabs.com/images/ardanlabs-logo.svg" width="250">
 
-## Ultimate Go: Service with Kubernetes 3.0
+## Ultimate Go: Service with Kubernetes 4.0
 
 _This course teaches you how to build production-level services in Go, leveraging the power of Kubernetes._
 
