@@ -1,5 +1,6 @@
 ## Required Software and Installation Instructions
 
+### Makefile
 The instructions for installing all the tooling and dependencies can be found in the `makefile`. However, before reading the `makefile` please make sure the following is installed and working.
 
 ### Golang
