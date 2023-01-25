@@ -1,6 +1,6 @@
-## Required Software and Keys
+## Required Software and Installation Instructions
 
-The following items are required to build and run the services associated with the project.
+The instructions for installing all the tooling and dependencies can be found in the `makefile`. However, before reading the `makefile` please make sure the following is installed and working.
 
 ### Golang
 The minimum supported version of Go is `1.18`. To upgrade your installation of Go, see the [documentation](https://golang.org/doc/install).
@@ -20,37 +20,3 @@ processors=4
 ```
 
 On Linux, the default scheduler does not have any constraints. To set limits and other constraints, see [the documentation](https://docs.docker.com/config/containers/resource_constraints/).
-
-### Staticcheck
-This project uses `staticcheck` as the linter for code correctness and Go idioms. Running tests will require the use of `staticcheck`. Information on installing `staticcheck` can be found [here](https://staticcheck.io/docs).
-
-### Go Vulnerability
-This project uses `govulncheck` for vulnerability management. Running tests will require the use of `govulncheck`.
-Information on installing `govulncheck` can be found [here](https://go.dev/security/vuln).
-
-## Downloading The Project
-
-You can use the traditional `go get` command to download this project into your configured [GOPATH](https://www.ardanlabs.com/blog/2016/05/installing-go-and-your-workspace.html).
-
-```
-$ GO111MODULE=off go get -d github.com/ardanlabs/service
-```
-
-The recommended option is to use the git clone command and clone the project anywhere on disk.
-
-```
-$ cd $HOME
-$ mkdir code
-$ cd code
-$ git clone https://github.com/ardanlabs/service
-$ cd service
-```
-
-## Running Tests
-
-With Docker installed, navigate to the root of the project and run the test suite.
-
-```
-$ cd $HOME/code/service
-$ make test
-```
