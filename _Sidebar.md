@@ -2,9 +2,5 @@
 * Getting Started
 	* [Requirements](https://github.com/ardanlabs/service/wiki/requirements)
 	* [Go Modules](https://github.com/ardanlabs/service/wiki/go-modules)
-* Running The Project
-	* [KIND](https://github.com/ardanlabs/service/wiki/running-kind)
-* Security
-	* [Getting Started](https://github.com/ardanlabs/service/wiki/security-getting-started)
-	* [Steps](https://github.com/ardanlabs/service/wiki/security-steps)
+        * [Running The Project](https://github.com/ardanlabs/service/wiki/running-kind)
 * [Course Outline](https://github.com/ardanlabs/service/wiki/course-outline)
