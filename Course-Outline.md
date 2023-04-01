@@ -73,7 +73,7 @@ We introduce applying Quotas to the deployment and discuss the problems that can
 - 5.2: Adjust GOMAXPROCS to match the CPU Quota
 
 ### 6.0 - Finish Initial Service Startup/Shutdown
-We finish the inital startup and shutdown of the service.
+We finish the initial startup and shutdown of the service.
 
 - 6.1: Configuration
 - 6.2: Debugging / Metrics
