@@ -121,8 +121,9 @@ We add Hashicorp's Vault to our K8s environment. Then we add support to our admi
 We integrate authentication and authorization support into the project by developing a packages to generate and validate tokens. Then we integrate the packages into the application and test things are working.
 
 - 11.1: Auth Package
-- 11.2: Auth Unit Test
-- 11.3: Add Middleware
+- 11.2: Open Policy Agent
+- 11.3: Auth Unit Test
+- 11.4: Add Middleware
 
 ### 12.0 - Database Support
 We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
