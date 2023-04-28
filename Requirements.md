@@ -17,7 +17,7 @@ On Windows with the [WSL2 backend](https://docs.docker.com/desktop/windows/wsl/)
 
 ```
 [wsl2]
-processors=4
+processors=3
 ```
 
 On Linux, the default scheduler does not have any constraints. To set limits and other constraints, see [the documentation](https://docs.docker.com/config/containers/resource_constraints/).
