@@ -147,6 +147,7 @@ We talk about the business packages that will exist in the core layer. Then we a
 - 14.3: Store Database Package Design
 - 14.4: Store Cache Package Design
 - 14.5: Core to Core Events
+- 14.6: Views
 
 ### 15.0 - Testing Data Business Packages
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
