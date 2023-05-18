@@ -125,29 +125,29 @@ We integrate authentication and authorization support into the project by develo
 - 11.3: Auth Unit Test
 - 11.4: Add Middleware
 
-### 12.0 - Database Support
-We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
-
-- 12.1: Kubernetes Support for Postgres
-- 12.2: Create Database Package
-- 12.3: Update Readiness Handler to Perform DB Checks
-
-### 13.0 - Database Migrations and Seeding
-We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. FInally, we add support in Kubernetes to run the migration and seeding on POD startup.
-
-- 13.1: Maintaining Database Schemas
-- 13.2: Seeding Data
-- 13.3: Add Init Containers to Automate Migrations
-
-### 14.0 - Business Packages
+### 12.0 - Business Packages
 We talk about the business packages that will exist in the core layer. Then we add the core user and storage packages for managing users in the database. We provide support for adding, updating, deleting, retrieving, and caching users plus talk about all the engineering decisions that go into these types of CRUD based APIs.
 
-- 14.1: Design Philosophies, Policies, and Guidelines
-- 14.2: Core Business Package Design
-- 14.3: Store Database Package Design
-- 14.4: Store Cache Package Design
-- 14.5: Core to Core Events
-- 14.6: Views
+- 12.1: Design Philosophies, Policies, and Guidelines
+- 12.2: Core Business Package Design
+- 12.3: Store Database Package Design
+- 12.4: Store Cache Package Design
+- 12.5: Core to Core Events
+- 12.6: Views
+
+### 13.0 - Database Support
+We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
+
+- 13.1: Kubernetes Support for Postgres
+- 13.2: Create Database Package
+- 13.3: Update Readiness Handler to Perform DB Checks
+
+### 14.0 - Database Migrations and Seeding
+We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. FInally, we add support in Kubernetes to run the migration and seeding on POD startup.
+
+- 14.1: Maintaining Database Schemas
+- 14.2: Seeding Data
+- 14.3: Add Init Containers to Automate Migrations
 
 ### 15.0 - Testing Data Business Packages
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
