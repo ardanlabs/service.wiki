@@ -51,6 +51,7 @@ This project contains the following features:
 * Vendoring dependencies with Modules, requires Go 1.18 or higher.
 * Continuous deployment pipeline.
 * Integration with CircleCI for enterprise-level CI/CD.
+* Tempo and Grafana support to collect and visualize otel traces.
 
 ## Business Problem
 
@@ -73,4 +74,4 @@ The following services are used within the scope of the project.
 
 * **vault** : System used to manage private/public keys.
 * **postgres** : Database used to store users, products, and sales.
-* **zipkin** : System used to collect and query application traces.
+* **Tempo/Grafana** : System used to collect and query application traces.
