@@ -74,4 +74,4 @@ The following services are used within the scope of the project.
 
 * **vault** : System used to manage private/public keys.
 * **postgres** : Database used to store users, products, and sales.
-* **Tempo/Grafana** : System used to collect and query application traces.
+* **tempo/grafana** : System used to collect and query application traces.
