@@ -179,7 +179,7 @@ We add tracing to the project by integrating Open Telemetry and Zipkin.
 
 - 19.1: Integrate OTEL Web Handler into the Framework
 - 19.2: Integrate OTEL into Service Startup
-- 19.3: Kubernetes Support for Zipkin
+- 19.3: Kubernetes Support for Tempo and Grafana
 - 19.4: Add Tracing Calls Inside Functions to Trace
 
 ### 20.0 - Review Service Project
