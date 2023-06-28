@@ -174,13 +174,13 @@ We add the web handlers for the new user CRUD support. We also write integration
 - 18.2: Support for Starting and Stopping an Integration Test
 - 18.3: Write Integration Tests for Users
 
-### 19.0 - Open Telemetry
+### 19.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
 - 19.1: Integrate OTEL Web Handler into the Framework
 - 19.2: Integrate OTEL into Service Startup
-- 19.3: Kubernetes Support for Tempo and Grafana
-- 19.4: Add Tracing Calls Inside Functions to Trace
+- 19.3: Add Tracing Calls Inside Functions to Trace
+- 19.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
 ### 20.0 - Review Service Project
 Review service project and get it running
