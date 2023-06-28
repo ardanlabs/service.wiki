@@ -12,6 +12,16 @@ _For further class information, please see the **[Class Schedule](https://www.ev
 
 ## Course Videos
 
+### Service 4.1
+
+This branch of code in this repo denotes the code that was used in the filming of the 4.1 video course.
+
+https://github.com/ardanlabs/service/tree/service4.1
+
+The repo contains the code that was written in the filming of the 4.0 video course and there is a well specified commit message for each push you will see in the video.
+
+https://github.com/ardanlabs/service4.1-video
+
 ### Service 4
 
 This branch of code in this repo denotes the code that was used in the filming of the 4.0 video course.
@@ -21,16 +31,6 @@ https://github.com/ardanlabs/service/tree/service4
 The repo contains the code that was written in the filming of the 4.0 video course and there is a well specified commit message for each push you will see in the video.
 
 https://github.com/ardanlabs/service4-video
-
-### Service 3
-
-This branch of code in this repo denotes the code that was used in the filming of the 3.0 video course.
-
-https://github.com/ardanlabs/service/tree/service3
-
-The repo contains the code that was written in the filming of the 3.0 video course and is tagged for each section of the course outline where code is pushed.
-
-https://github.com/ardanlabs/service3-video
 
 ## Course Curriculum
 
