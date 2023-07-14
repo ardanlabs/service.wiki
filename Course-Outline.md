@@ -160,30 +160,38 @@ We talk about the storage packages that will exist under the core layer. Then we
 - 16.2: Store Database Package Design
 - 16.3: Store Cache Package Design
 
-### 17.0 - Testing Data Business Packages
+### 17.0 - Transactions
+We talk about how to add transactions to the system that will allow for cross domain transactions.
+- 17.1: Design Philosophies, Policies, and Guidelines
+- 17.2: Transaction Interfaces and Support
+- 17.3: Transaction Middleware
+- 17.4: Storage, Business, and Application Integration
+
+### 18.0 - Testing Business Packages
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
 
-- 17.1: Support for Starting and Stopping Containers
-- 17.2: Support for Starting and Stopping a Unit Test
-- 17.3: Write User CRUD Data Unit Tests
+- 18.1: Support for Starting and Stopping Containers
+- 18.2: Support for Starting and Stopping a Unit Test
+- 18.3: Write User CRUD Unit Tests
+- 18.4: Write Transaction CRUD Unit test
 
-### 18.0 - REST API
+### 19.0 - REST API
 We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
 
-- 18.1: Writing User Web Handlers
-- 18.2: Support for Starting and Stopping an Integration Test
-- 18.3: Write Integration Tests for Users
+- 19.1: Writing User Web Handlers
+- 19.2: Support for Starting and Stopping an Integration Test
+- 19.3: Write Integration Tests for Users
 
-### 19.0 - Observability
+### 20.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 19.1: Integrate OTEL Web Handler into the Framework
-- 19.2: Integrate OTEL into Service Startup
-- 19.3: Add Tracing Calls Inside Functions to Trace
-- 19.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 20.1: Integrate OTEL Web Handler into the Framework
+- 20.2: Integrate OTEL into Service Startup
+- 20.3: Add Tracing Calls Inside Functions to Trace
+- 20.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
-### 20.0 - Review Service Project
+### 21.0 - Review Service Project
 Review service project and get it running
 
-- 20.1: Check For Dependcy Upgrades
-- 20.2: Rebuild and Run the Project
+- 21.1: Check For Dependcy Upgrades
+- 21.2: Rebuild and Run the Project
