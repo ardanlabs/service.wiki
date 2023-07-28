@@ -9,7 +9,7 @@ The minimum supported version of Go is `1.18`. To upgrade your installation of G
 ### Docker
 This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/).
 
-Your settings should provide Docker 4 CPUs at the very least.  To modify the number of CPUs, use the docker desktop management interface, select _Preferences_, then _Resources_, and _Advanced_ as shown here. Select the number of CPUs, and click _Apply & Restart_ to restart the docker service.
+Your settings should provide Docker 2 CPUs at the very least.  To modify the number of CPUs, use the docker desktop management interface, select _Preferences_, then _Resources_, and _Advanced_ as shown here. Select the number of CPUs, and click _Apply & Restart_ to restart the docker service.
 
 ![docker mac desktop showing advanced preferences.](https://docs.docker.com/desktop/mac/images/menu/prefs-advanced.png)
 
