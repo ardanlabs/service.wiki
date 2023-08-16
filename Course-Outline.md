@@ -62,7 +62,7 @@ We begin to build the service with a focus on the ability to deploy the service 
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
 
 - 4.1: Clusters, Nodes and Pods
-- 4.2: Start the Kuberenetes Cluster
+- 4.2: Start the Kubernetes Cluster
 - 4.3: Create/Build Dockerfile for the Service
 - 4.4: Create/Apply K8s Deployment for the Service
 
