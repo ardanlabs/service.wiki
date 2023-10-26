@@ -77,8 +77,7 @@ We finish the initial startup and shutdown of the service.
 
 - 6.1: Configuration
 - 6.2: Debugging / Metrics
-- 6.3: Telepresence for Cluster Access
-- 6.4: Shutdown Signaling and Load Shedding
+- 6.3: Shutdown Signaling and Load Shedding
 
 ### 7.0 - Web Framework
 We build out our own router by extending an existing one. This gives us a framework for injecting business logic into the processing of requests. It also allows for more consistency in the handling of requests.
@@ -108,14 +107,10 @@ We gain an understanding of how JWT's work and their shortcomings.
 - 9.3: Token Generation
 - 9.4: Token Signature Validation
 
-### 10.0 - Secrets Support
-We add Hashicorp's Vault to our K8s environment. Then we add support to our admin tooling to add our private key to Vault and configure the tool to run inside a K8s init container. Then we write a package for retrieving the private key for application use.
+### 10.0 - Key Store
+We create a simple key store for the project to store and retrieve the private key.
 
-- 10.1: Kubernetes Support for Vault
-- 10.2: Admin Support to Load Keys
-- 10.3: Add Init Containers to Load Keys
-- 10.4: Create Vault Package
-- 10.5: Vault Unit Test
+- 10.1: Key Store Package
 
 ### 11.0 - Authentication / Authorization
 We integrate authentication and authorization support into the project by developing a packages to generate and validate tokens. Then we integrate the packages into the application and test things are working.
@@ -131,67 +126,61 @@ We talk about the need for liveness and readiness probes and how to integrate th
 - 12.1: Check Group Routes
 - 12.2: K8s Base Sales Changes
 
-### 13.0 - Business Packages
-We talk about the business packages that will exist in the core layer. Then we add the core user package for managing users in the system. We provide support for adding, updating, deleting, and retrieving users plus talk about all the engineering decisions that go into these types of CRUD based APIs.
-
-- 13.1: Design Philosophies, Policies, and Guidelines
-- 13.2: Core Business Package Design
-- 13.3: Core to Core Events
-- 13.4: Views
-
-### 14.0 - Database Support
+### 13.0 - Database Support
 We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
-- 14.1: Kubernetes Support for Postgres
-- 14.2: Create Database Package
-- 14.3: Update Readiness Handler to Perform DB Checks
+- 13.1: Kubernetes Support for Postgres
+- 13.2: Create Database Package
+- 13.3: Update Readiness Handler to Perform DB Checks
 
-### 15.0 - Database Migrations and Seeding
-We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. FInally, we add support in Kubernetes to run the migration and seeding on POD startup.
+### 14.0 - Database Migrations and Seeding
+We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. Finally, we add support in Kubernetes to run the migration and seeding on POD startup.
 
-- 15.1: Maintaining Database Schemas
-- 15.2: Seeding Data
-- 15.3: Add Init Containers to Automate Migrations
+- 14.1: Maintaining Database Schemas
+- 14.2: Seeding Data
+- 14.3: Add Init Containers to Automate Migrations
 
-### 16.0 - Storage Packages
-We talk about the storage packages that will exist under the core layer. Then we add the storage user package for managing users in the database. We provide support for adding, updating, deleting, retrieving, and caching users plus talk about all the engineering decisions that go into these types of CRUD based APIs.
+### 15.0 - Business Packages
+We talk about the domain architecture that is implemented in the project. We talk about the semantics of the architecture and implement one API that allows for the creation of a user.
 
-- 16.1: Design Philosophies, Policies, and Guidelines
-- 16.2: Store Database Package Design
-- 16.3: Store Cache Package Design
+- 15.1: Domain Architecture Review
+- 15.2: Data Flow Trust vs Non-Trust
+- 15.3: User Core Business Package Create API
+- 15.4: Add User Table To Migration
+- 15.5: Seed Two Users
+- 15.4: User Storage Package Create API
 
-### 17.0 - Transactions
-We talk about how to add transactions to the system that will allow for cross domain transactions.
-- 17.1: Design Philosophies, Policies, and Guidelines
-- 17.2: Transaction Interfaces and Support
-- 17.3: Transaction Middleware
-- 17.4: Storage, Business, and Application Integration
+### 16.0 - REST API
+We add the web handlers for the new user CRUD support.
 
-### 18.0 - Testing Business Packages
+- 16.1: Add User Group and Create API
+- 16.2: Run Entire Project To Test Create API
+
+### 17.0 - Testings
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
 
-- 18.1: Support for Starting and Stopping Containers
-- 18.2: Support for Starting and Stopping a Unit Test
-- 18.3: Write User CRUD Unit Tests
-- 18.4: Write Transaction CRUD Unit test
+- 17.1: Support for Starting and Stopping Containers
+- 17.2: Support for Starting and Stopping a Test
+- 17.3: Write User CRUD Unit Test
+- 17.4: Write User CRUD App Test
 
-### 19.0 - REST API
-We add the web handlers for the new user CRUD support. We also write integration tests to validate everything is working.
+### 18.0 - Transactions
+We talk about how to add transactions to the system that will allow for cross domain transactions.
+- 18.1: Design Philosophies, Policies, and Guidelines
+- 18.2: Transaction Interfaces and Support
+- 18.3: Transaction Middleware
+- 18.4: Storage, Business, and Application Integration
 
-- 19.1: Writing User Web Handlers
-- 19.2: Support for Starting and Stopping an Integration Test
-- 19.3: Write Integration Tests for Users
-
-### 20.0 - Observability
+### 19.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 20.1: Integrate OTEL Web Handler into the Framework
-- 20.2: Integrate OTEL into Service Startup
-- 20.3: Add Tracing Calls Inside Functions to Trace
-- 20.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 19.1: Integrate OTEL Web Handler into the Framework
+- 19.2: Integrate OTEL into Service Startup
+- 19.3: Add Tracing Calls Inside Functions to Trace
+- 19.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
-### 21.0 - Review Service Project
+### 20.0 - Review Service Project
 Review service project and get it running
 
-- 21.1: Check For Dependcy Upgrades
-- 21.2: Rebuild and Run the Project
+- 20.1: Check For Dependcy Upgrades
+- 20.2: Rebuild and Run the Project
