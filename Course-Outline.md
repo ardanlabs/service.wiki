@@ -140,21 +140,20 @@ We define our schema and provide support for migration schema changes over time.
 - 14.2: Seeding Data
 - 14.3: Add Init Containers to Automate Migrations
 
-### 15.0 - Business Packages
-We talk about the domain architecture that is implemented in the project. We talk about the semantics of the architecture and implement one API that allows for the creation of a user.
+### 15.0 - Data/Domain Oriented Archiecture
+We talk about the data/domain oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
 
 - 15.1: Domain Architecture Review
 - 15.2: Data Flow Trust vs Non-Trust
-- 15.3: User Core Business Package Create API
-- 15.4: Add User Table To Migration
-- 15.5: Seed Two Users
-- 15.4: User Storage Package Create API
 
-### 16.0 - REST API
-We add the web handlers for the new user CRUD support.
+### 16.0 - App, Business, and Storage Implementation
+We implement one CRUD based API for the entire stack of App, Business, and Storage.
 
-- 16.1: Add User Group and Create API
-- 16.2: Run Entire Project To Test Create API
+- 16.1: User Core Business Package : Create API
+- 16.2: Add User Table To Migration and Seed Two Users
+- 16.3: User Storage Package : Create API
+- 16.4: Add User Handler Group : Create API
+- 16.5: Run Entire Project To Test : Create API
 
 ### 17.0 - Testings
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
