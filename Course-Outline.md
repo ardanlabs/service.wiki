@@ -162,6 +162,8 @@ We add docker and unit testing support for writing unit tests against a real dat
 - 17.2: Support for Starting and Stopping a Test
 - 17.3: Write User CRUD Unit Test
 - 17.4: Write User CRUD App Test
+  - 17.4.1: Add Query Based User Business, Storage, and App Functionality
+  - 17.4.2: Write App Layer User Test
 
 ### 18.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
