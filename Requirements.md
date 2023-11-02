@@ -4,7 +4,7 @@
 The instructions for installing all the tooling and dependencies can be found in the `makefile`. However, before reading the `makefile` please make sure the following is installed and working.
 
 ### Golang
-The minimum supported version of Go is `1.18`. To upgrade your installation of Go, see the [documentation](https://golang.org/doc/install).
+The minimum supported version of Go is `1.21`. To upgrade your installation of Go, see the [documentation](https://golang.org/doc/install).
 
 ### Docker
 This project uses Docker and it's required to run this software on your local machine. Information on installing Docker can be found [here](https://docs.docker.com/install/).
