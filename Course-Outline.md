@@ -2,7 +2,7 @@
 
 ## Ultimate Go: Service with Kubernetes 4.1
 
-_This course teaches you how to build production-level services in Go, leveraging the power of Kubernetes._
+_This course teaches you how to build production-level services in Go, leveraging the power of a Domain Driven, Data Oriented Archiecture deployed in Kubernetes._
 
 From the beginning of the course, you will pair-program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a production-ready Go service.
 
