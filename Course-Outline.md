@@ -69,8 +69,9 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
 ### 5.0 - Kubernetes Quotas
 We introduce applying Quotas to the deployment and discuss the problems that can result.
 
-- 5.1: Setting CPU Quotas
-- 5.2: Adjust GOMAXPROCS to match the CPU Quota
+- 5.1: Understanding CPU Quotas
+- 5.2: Understanding the Go Scheduler
+- 5.3: Adjust GOMAXPROCS to maximize performance
 
 ### 6.0 - Finish Initial Service Startup/Shutdown
 We finish the initial startup and shutdown of the service.
@@ -140,48 +141,51 @@ We define our schema and provide support for migration schema changes over time.
 - 14.2: Seeding Data
 - 14.3: Add Init Containers to Automate Migrations
 
-### 15.0 - Data/Domain Oriented Archiecture
-We talk about the data/domain oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
+### 15.0 - Domain Driven Data Oriented Archiecture
+We talk about the data driven data oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
 
-- 15.1: Domain Architecture Review
+- 15.1: Architecture Review
 - 15.2: Data Flow Trust vs Non-Trust
 
 ### 16.0 - App, Business, and Storage Implementation
-We implement one CRUD based API for the entire stack of App, Business, and Storage.
+We implement the Create domain inside the App, Business, and Storage layers.
 
-- 16.1: User Core Business Package : Create API
-- 16.2: Add User Table To Migration and Seed Two Users
-- 16.3: User Storage Package : Create API
-- 16.4: Add User Handler Group : Create API
-- 16.5: Run Entire Project To Test : Create API
+- 16.1: Business Layer Support
+- 16.2: Database Migration Support
+- 16.3: Storage Layer Support
+- 16.4: App Layer Support
+- 16.5: Run Entire Project To Test
 
-### 17.0 - Testings
+### 17.0 - Unit Testing
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
 
-- 17.1: Support for Starting and Stopping Containers
-- 17.2: Support for Starting and Stopping a Test
-- 17.3: Write User CRUD Unit Test
-- 17.4: Write User CRUD App Test
-  - 17.4.1: Add Query Based User Business, Storage, and App Functionality
-  - 17.4.2: Write App Layer User Test
+- 17.1: Starting and Stopping Containers
+- 17.2: Starting and Stopping a Test
+- 17.3: Write Unit Test
 
-### 18.0 - Transactions
+### 18.0 - Query Support and App Layer Testing
+We add query support to the system and write an application layer test.
+- 18.1: Add Business, Storage, and App Layer Query Support
+- 18.2: Add filtering, ordering, and paging
+- 18.2: Write App Layer Test
+
+### 19.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
-- 18.1: Design Philosophies, Policies, and Guidelines
-- 18.2: Transaction Interfaces and Support
-- 18.3: Transaction Middleware
-- 18.4: Storage, Business, and Application Integration
+- 19.1: Design Philosophies, Policies, and Guidelines
+- 19.2: Transaction Interfaces and Support
+- 19.3: Transaction Middleware
+- 19.4: Storage, Business, and Application Integration
 
-### 19.0 - Observability
+### 20.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 19.1: Integrate OTEL Web Handler into the Framework
-- 19.2: Integrate OTEL into Service Startup
-- 19.3: Add Tracing Calls Inside Functions to Trace
-- 19.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 20.1: Integrate OTEL Web Handler into the Framework
+- 20.2: Integrate OTEL into Service Startup
+- 20.3: Add Tracing Calls Inside Functions to Trace
+- 20.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
-### 20.0 - Review Service Project
+### 21.0 - Review Service Project
 Review service project and get it running
 
-- 20.1: Check For Dependcy Upgrades
-- 20.2: Rebuild and Run the Project
+- 21.1: Check For Dependcy Upgrades
+- 21.2: Rebuild and Run the Project
