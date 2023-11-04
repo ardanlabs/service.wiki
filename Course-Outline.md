@@ -141,7 +141,7 @@ We define our schema and provide support for migration schema changes over time.
 - 14.2: Seeding Data
 - 14.3: Add Init Containers to Automate Migrations
 
-### 15.0 - Domain Driven Data Oriented Archiecture
+### 15.0 - Domain Driven, Data Oriented Archiecture
 We talk about the data driven data oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
 
 - 15.1: Architecture Review
