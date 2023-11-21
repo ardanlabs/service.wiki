@@ -185,13 +185,7 @@ _"Don’t cling to a mistake because you spent so much time making it." - Aubrey
 
 ---
 
-### Design Philosophy
-
-You can't look at a piece of code, function or algorithm and determine if it smells good or bad without a design philosophy. These four major categories are the basis for code reviews and should be prioritized in this order: Integrity, Readability, Simplicity and then Performance. You must consciously and with great reason be able to explain the category you are choosing.
-
----
-
-#### Integrity
+### Integrity
 
 **_We need to become very serious about reliability._**
 
@@ -247,7 +241,7 @@ _"Instability is a drag on innovation." - Yehudah Katz_
 
 ---
 
-#### Readability
+### Readability
 
 **_We must structure our systems to be more comprehensible._**
 
@@ -285,7 +279,7 @@ _"Reducing complexity is more powerful than hiding it." - Chris Hines_
 
 ---
 
-#### Simplicity
+### Simplicity
 
 **_We must understand that simplicity is hard to design and complicated to build._**
 
@@ -326,7 +320,7 @@ _"Computing is all about abstractions. Those below yours are just details. Those
 
 ---
 
-#### Performance
+### Performance
 
 **_We must compute less to get the results we need._**
 
