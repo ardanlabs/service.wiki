@@ -1,38 +1,36 @@
-<img src="https://www.ardanlabs.com/images/ardanlabs-logo.svg" width="250">
-
-## Ultimate Go: Service with Kubernetes 4.1
-
-_This course teaches you how to build production-level services in Go, leveraging the power of a Domain Driven, Data Oriented Archiecture deployed in Kubernetes._
-
-From the beginning of the course, you will pair-program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a production-ready Go service.
+This course teaches you how to build production-level services in Go, leveraging the power of a Domain Driven, Data Oriented Archiecture deployed in Kubernetes. From the beginning of the course, you will pair-program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a production-ready Go service.
 
 With each new feature that is added to the service, you will learn how to deploy and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repository for personal access and review.
 
-_For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
+_For further class information, please see the [class schedule](https://www.eventbrite.com/o/ardan-labs-7092394651) or review the [self-study](https://www.ardanlabs.com/training/individual-on-demand) options_
 
-## Course Videos
+---
 
-### Service 4.1
+### Design Philosophy, Review, and Culture
 
-This branch of code in this repo denotes the code that was used in the filming of the 4.1 video course.
+This class tries to teach to these core design philosophies, review practices, and culture.
 
-https://github.com/ardanlabs/service/tree/service4.1
+**There are three core design philosophies that drive every guideline:**
 
-The repo contains the code that was written in the filming of the 4.0 video course and there is a well specified commit message for each push you will see in the video.
+* Don’t make things easy to do, make things easy to understand.
+* Every encapsulation must define a new and precise semantic.
+* Engineer with clear and obvious layers of concern and purpose.
 
-https://github.com/ardanlabs/service4.1-video
+**There are three core reviews that must be performed with each change:**
 
-### Service 4
+* Can this change be maintained, managed, and debugged by the team?
+* Is this change the minimal code needed right now to solve the problem?
+* Does this change violate any style or project guidelines?
 
-This branch of code in this repo denotes the code that was used in the filming of the 4.0 video course.
+**There are three core aspects of a team’s culture that should be cultivated:**
 
-https://github.com/ardanlabs/service/tree/service4
+* Uncertainty is not a license to guess, but a directive to stop and learn more.
+* Don’t focus on reuse, focus on constant review and refactoring.
+* Be open to discussion and pivot as new things are learned and discovered.
 
-The repo contains the code that was written in the filming of the 4.0 video course and there is a well specified commit message for each push you will see in the video.
+---
 
-https://github.com/ardanlabs/service4-video
-
-## Course Curriculum
+### Course Curriculum
 
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
