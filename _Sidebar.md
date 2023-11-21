@@ -2,3 +2,4 @@
 * [Requirements](https://github.com/ardanlabs/service/wiki/requirements)
 * [Course Outline](https://github.com/ardanlabs/service/wiki/course-outline)
 * [Design Guidelines](https://github.com/ardanlabs/service/wiki/design-guidelines)
+* [Data Oriented Design](https://github.com/ardanlabs/service/wiki/data-oriented-design)
