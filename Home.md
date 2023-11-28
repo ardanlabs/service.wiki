@@ -30,6 +30,8 @@ This project contains the following features:
 * Continuous deployment pipeline.
 * Integration with CircleCI for enterprise-level CI/CD.
 * Tempo and Grafana support to collect and visualize otel traces.
+* Tooling that autogenerates documentation from reading the code.
+* Tooling that generates code for each layer when adding a new domain.
 
 ## Business Problem
 
