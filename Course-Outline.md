@@ -125,65 +125,59 @@ We talk about the need for liveness and readiness probes and how to integrate th
 - 12.1: Check Group Routes
 - 12.2: K8s Base Sales Changes
 
-### 13.0 - Database Support
-We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
-
-- 13.1: Kubernetes Support for Postgres
-- 13.2: Create Database Package
-- 13.3: Update Readiness Handler to Perform DB Checks
-
-### 14.0 - Database Migrations and Seeding
-We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. Finally, we add support in Kubernetes to run the migration and seeding on POD startup.
-
-- 14.1: Maintaining Database Schemas
-- 14.2: Seeding Data
-- 14.3: Add Init Containers to Automate Migrations
-
-### 15.0 - Domain Driven, Data Oriented Archiecture
+### 13.0 - Domain Driven, Data Oriented Archiecture
 We talk about the data driven data oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
 
-- 15.1: Architecture Review
-- 15.2: Data Flow Trust vs Non-Trust
+- 13.1: Architecture Review
+- 13.2: Data Flow Trust vs Non-Trust
+
+### 14.0 - Database Support
+We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
+
+- 14.1: Kubernetes Support for Postgres
+- 14.2: Create Database Package
+- 14.3: Update Readiness Handler to Perform DB Checks
+
+### 15.0 - Database Migrations and Seeding
+We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. Finally, we add support in Kubernetes to run the migration and seeding on POD startup.
+
+- 15.1: Maintaining Database Schemas
+- 15.2: Seeding Data
+- 15.3: Add Init Containers to Automate Migrations
 
 ### 16.0 - App, Business, and Storage Implementation
 We implement the Create domain inside the App, Business, and Storage layers.
 
-- 16.1: Business Layer Support
-- 16.2: Database Migration Support
-- 16.3: Storage Layer Support
-- 16.4: App Layer Support
-- 16.5: Run Entire Project To Test
+- 16.1: User Business Layer Support
+- 16.2: User Storage Layer Support
+- 16.3: User App Layer Support
+- 16.4: User Database Migration Support
+- 16.5: Run Project To Test
 
 ### 17.0 - Unit Testing
 We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
 
 - 17.1: Starting and Stopping Containers
 - 17.2: Starting and Stopping a Test
-- 17.3: Write Unit Test
+- 17.3: Write User Unit Test
 
-### 18.0 - Query Support and App Layer Testing
-We add query support to the system and write an application layer test.
-- 18.1: Add Business, Storage, and App Layer Query Support
-- 18.2: Add filtering, ordering, and paging
-- 18.2: Write App Layer Test
-
-### 19.0 - Transactions
+### 18.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
-- 19.1: Design Philosophies, Policies, and Guidelines
-- 19.2: Transaction Interfaces and Support
-- 19.3: Transaction Middleware
-- 19.4: Storage, Business, and Application Integration
+- 18.1: Design Philosophies, Policies, and Guidelines
+- 18.2: Transaction Interfaces and Support
+- 18.3: Transaction Middleware
+- 18.4: Storage, Business, and Application Integration
 
-### 20.0 - Observability
+### 19.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 20.1: Integrate OTEL Web Handler into the Framework
-- 20.2: Integrate OTEL into Service Startup
-- 20.3: Add Tracing Calls Inside Functions to Trace
-- 20.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 19.1: Integrate OTEL Web Handler into the Framework
+- 19.2: Integrate OTEL into Service Startup
+- 19.3: Add Tracing Calls Inside Functions to Trace
+- 19.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
-### 21.0 - Review Service Project
+### 20.0 - Review Service Project
 Review service project and get it running
 
-- 21.1: Check For Dependcy Upgrades
-- 21.2: Rebuild and Run the Project
+- 20.1: Check For Dependcy Upgrades
+- 20.2: Rebuild and Run the Project
