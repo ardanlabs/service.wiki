@@ -154,12 +154,13 @@ We implement the Create domain inside the App, Business, and Storage layers.
 - 16.4: User Database Migration Support
 - 16.5: Run Project To Test
 
-### 17.0 - Unit Testing
-We add docker and unit testing support for writing unit tests against a real database and write the actual user package tests.
+### 17.0 - Testing
+We add docker and unit testing support for writing tests against a real database and write the actual user package tests.
 
 - 17.1: Starting and Stopping Containers
 - 17.2: Starting and Stopping a Test
 - 17.3: Write User Unit Test
+- 17.4: App Layer Tests
 
 ### 18.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
