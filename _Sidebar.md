@@ -4,3 +4,4 @@
 * [Design Guidelines](https://github.com/ardanlabs/service/wiki/design-guidelines)
 * [Data Oriented Design](https://github.com/ardanlabs/service/wiki/data-oriented-design)
 * [Project Structure](https://github.com/ardanlabs/service/wiki/project-structure)
+* [Modules](https://github.com/ardanlabs/service/wiki/modules)
