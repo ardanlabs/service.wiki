@@ -1,6 +1,7 @@
 * [Home](https://github.com/ardanlabs/service/wiki/home)
 * [Requirements](https://github.com/ardanlabs/service/wiki/requirements)
 * [Course Outline](https://github.com/ardanlabs/service/wiki/course-outline)
+* [Reading](https://github.com/ardanlabs/service/wiki/reading)
 * [Design Guidelines](https://github.com/ardanlabs/service/wiki/design-guidelines)
 * [Data Oriented Design](https://github.com/ardanlabs/service/wiki/data-oriented-design)
 * [Project Structure](https://github.com/ardanlabs/service/wiki/project-structure)
