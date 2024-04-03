@@ -14,11 +14,12 @@ This project should not be considered a web framework. Coding is a discovery pro
 This project contains the following features:
 
 * Ground up architecture and design for Kubernetes.
+* Domain Driven, Data Oriented Design
+* Separation of api protocols and app/business layer logic.
 * Configure and manage local and production K8s environments.
 * Minimal web service application framework.
 * Middleware integration.
 * Database support using Postgres.
-* Secret support using Hashicorp Vault.
 * CRUD based pattern.
 * Role-based access control (RBAC).
 * Account signup and user management.
@@ -47,11 +48,10 @@ The following services are used within the scope of the project.
 
 ### Internal Services
 
-* **sales-api** : Service that provides CRUD based endpoints for the garage sale business problem.
+* **salesapiweb** : Service that provides CRUD based endpoints for the garage sale business problem.
 * **metrics** : Sidecar for handling support for metics data. Showcases how a sidecar can be used.
 
 ### External Services
 
-* **vault** : System used to manage private/public keys.
 * **postgres** : Database used to store users, products, and sales.
 * **tempo/grafana** : System used to collect and query application traces.
