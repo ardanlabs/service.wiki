@@ -43,7 +43,7 @@ We begin to build the service with a focus on the ability to deploy the service 
 
 - 2.1: Project Layers, Policies, and Guidelines
 - 2.2: Prepare Project
-- 2.3: Logging
+- 2.3: Build Service with Logging
 
 ### 3.0 - Kubernetes
 We introduce Kubernetes and get a K8s environment up and running. At this point, everything we do runs in the K8s environment.
