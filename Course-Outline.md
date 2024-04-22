@@ -57,8 +57,8 @@ We introduce Kubernetes and get a K8s environment up and running. At this point,
 We introduce applying Quotas to the deployment and discuss the problems that can result.
 
 - 4.1: Understanding the Go Scheduler
-- 4.1: Understanding CPU Quotas
-- 4.3: Adjust GOMAXPROCS to maximize performance
+- 4.2: Understanding CPU Quotas
+- 4.3: Adding Qutoas and Adjusting GOMAXPROCS
 
 ### 5.0 - Finish Initial Service Startup/Shutdown
 We finish the initial startup and shutdown of the service.
