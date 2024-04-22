@@ -36,8 +36,7 @@ This class tries to teach to these core design philosophies, review practices, a
 Introduction to the class and all the engineering that you will learn.
 
 - 1.1: Design Philosophy, Guidelines, What to Expect
-- 1.2: Tooling to Install
-- 1.3: Images to Install
+- 1.2: Tooling and Images to Install
 
 ### 2.0 - Deploy First Mentality
 We begin to build the service with a focus on the ability to deploy the service in Kuberenetes.
