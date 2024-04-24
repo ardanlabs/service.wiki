@@ -106,68 +106,64 @@ We integrate authentication and authorization support into the project by develo
 - 10.1: Auth Package
 - 10.2: Open Policy Agent
 - 10.3: Auth Unit Test
-- 10.4: Add Middleware
+- 10.4: Auth Service
+- 10.5: Auth Client
+- 10.6: Add Middleware
 
-### 11.0 - Liveness and Readiness
-We talk about the need for liveness and readiness probes and how to integrate them into the solution.
-
-- 11.1: Check Group Routes
-- 11.2: K8s Base Sales Changes
-
-### 12.0 - Domain Driven, Data Oriented Archiecture
+### 11.0 - Domain Driven, Data Oriented Archiecture
 We talk about the data driven data oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
 
-- 12.1: Architecture Review
-- 12.2: Data Flow Trust vs Non-Trust
+- 11.1: Architecture Review
+- 11.2: Data Flow Trust vs Non-Trust
 
-### 13.0 - Database Support
+### 12.0 - Database Support
 We add a Postgres database to our K8s environment. Then we write a small database package that provides support for using the SQLx package more effectively. Finally, integrate the database package on application startup.
 
-- 13.1: Kubernetes Support for Postgres
-- 13.2: Create Database Package
-- 13.3: Update Readiness Handler to Perform DB Checks
+- 12.1: Kubernetes Support for Postgres
+- 12.2: Create Database Package
+- 12.3: Update Readiness Handler to Perform DB Checks
 
-### 14.0 - Database Migrations and Seeding
+### 13.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. Finally, we add support in Kubernetes to run the migration and seeding on POD startup.
 
-- 14.1: Maintaining Database Schemas
-- 14.2: Seeding Data
-- 14.3: Add Init Containers to Automate Migrations
+- 13.1: Maintaining Database Schemas
+- 13.2: Seeding Data
+- 13.3: Add Init Containers to Automate Migrations
 
-### 15.0 - API, App, Business, and Storage Implementation
+### 14.0 - API, App, Business, and Storage Implementation
 We implement the Create domain inside the App, Business, and Storage layers.
 
-- 15.1: User Business Layer Support
-- 15.2: User Storage Layer Support
-- 15.3: User App Layer Support
-- 15.4: User API Layer Support
-- 15.5: User Database Migration Support
-- 15.6: Run Project To Test
+- 14.1: User Business Layer Support
+- 14.2: User Storage Layer Support
+- 14.3: User App Layer Support
+- 14.4: User API Layer Support
+- 14.5: User Database Migration Support
+- 14.6: Run Project To Test
 
-### 16.0 - Testing
+### 15.0 - Testing
 We add docker and unit testing support for writing tests against a real database and write the actual user package tests.
 
-- 16.1: Starting and Stopping Containers
-- 16.2: Starting and Stopping a Test
-- 16.3: Write User Unit Test
-- 16.4: API Layer Tests
+- 15.1: Starting and Stopping Containers
+- 15.2: Starting and Stopping a Test
+- 15.3: Write User Unit Test
+- 15.4: API Layer Tests
 
-### 17.0 - Transactions
+### 16.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
-- 17.1: Design Philosophies, Policies, and Guidelines
-- 17.2: Transaction Interfaces and Support
-- 17.3: Transaction Middleware
-- 17.4: Storage, Business, and Application Integration
+- 16.1: Design Philosophies, Policies, and Guidelines
+- 16.2: Transaction Interfaces and Support
+- 16.3: Transaction Middleware
+- 16.4: Storage, Business, and Application Integration
 
-### 18.0 - Observability
+### 17.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 18.1: Integrate OTEL Web Handler into the Framework
-- 18.2: Integrate OTEL into Service Startup
-- 18.3: Add Tracing Calls Inside Functions to Trace
-- 18.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 17.1: Integrate OTEL Web Handler into the Framework
+- 17.2: Integrate OTEL into Service Startup
+- 17.3: Add Tracing Calls Inside Functions to Trace
+- 17.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
 
-### 19.0 - Review Service Project
+### 18.0 - Review Service Project
 Review service project and get it running
 
 - 19.1: Check For Dependcy Upgrades
