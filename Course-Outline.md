@@ -93,7 +93,7 @@ We gain an understanding of how JWT's work and their shortcomings.
 - 8.1: Understanding JWT
 - 8.2: Private/Public Key Generation
 - 8.3: Token Generation
-- 8.4: Token Signature Validation
+- 8.4: Token Signature Validation with OPA
 
 ### 9.0 - Key Store
 We create a simple key store for the project to store and retrieve the private key.
