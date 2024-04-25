@@ -104,11 +104,10 @@ We create a simple key store for the project to store and retrieve the private k
 We integrate authentication and authorization support into the project by developing a packages to generate and validate tokens. Then we integrate the packages into the application and test things are working.
 
 - 10.1: Auth Package
-- 10.2: Open Policy Agent
-- 10.3: Auth Unit Test
-- 10.4: Add Middleware
-- 10.5: Auth Service
-- 10.6: Auth Client
+- 10.2: Auth Unit Test
+- 10.3: Add Middleware
+- 10.4: Auth Service
+- 10.5: Auth Client
 
 ### 11.0 - Domain Driven, Data Oriented Archiecture
 We talk about the data driven data oriented architecture that is implemented in the project. We discuss the design philosophy, guidelines, and semantics of how the three layers of App, Business, and Storage work together.
