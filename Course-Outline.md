@@ -87,8 +87,8 @@ We add middleware functions for business-level logic that needs to be injected i
 - 7.3: Panic Handling
 - 7.4: Metrics
 
-### 8.0 - JSON Web Tokens (JWT)
-We gain an understanding of how JWT's work and their shortcomings. We also learn about open policy agent (OPA) and how we will use it to perform the actual authentication and authorization.
+### 8.0 - JSON Web Tokens (JWT) and Open Policy Agent (OPA)
+We gain an understanding of how JWT's work and their shortcomings. We also learn about OPA and how we will use it to perform the actual authentication and authorization.
 
 - 8.1: Understanding JWT
 - 8.2: Private/Public Key Generation
