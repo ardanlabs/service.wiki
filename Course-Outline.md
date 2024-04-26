@@ -128,15 +128,13 @@ We define our schema and provide support for migration schema changes over time.
 - 13.1: Maintaining Database Schemas and Seeds
 - 13.2: Admin Tooling and Init Containers to Automate Migrations
 
-### 14.0 - API, App, Business, and Storage Implementation
-We implement the Create domain inside the App, Business, and Storage layers.
+### 14.0 - API, App, Business, and Storage Domain Implementation
+We implement the User domain inside the App, Business, and Storage layers.
 
-- 14.1: User Business Layer Support
-- 14.2: User Storage Layer Support
-- 14.3: User App Layer Support
-- 14.4: User API Layer Support
-- 14.5: User Database Migration Support
-- 14.6: Run Project To Test
+- 14.1: User Business Domain Support
+- 14.2: User Storage Domain Support
+- 14.3: User App Domain Support
+- 14.4: User API Domain Support
 
 ### 15.0 - Testing
 We add docker and unit testing support for writing tests against a real database and write the actual user package tests.
