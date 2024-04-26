@@ -125,9 +125,8 @@ We add a Postgres database to our K8s environment. Then we write a small databas
 ### 13.0 - Database Migrations and Seeding
 We define our schema and provide support for migration schema changes over time. We also provide support for seeding the database. Finally, we add support in Kubernetes to run the migration and seeding on POD startup.
 
-- 13.1: Maintaining Database Schemas
-- 13.2: Seeding Data
-- 13.3: Add Init Containers to Automate Migrations
+- 13.1: Maintaining Database Schemas and Seeds
+- 13.2: Admin Tooling and Init Containers to Automate Migrations
 
 ### 14.0 - API, App, Business, and Storage Implementation
 We implement the Create domain inside the App, Business, and Storage layers.
