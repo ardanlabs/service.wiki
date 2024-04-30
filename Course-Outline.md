@@ -153,10 +153,7 @@ We talk about how the delegate and transaction systems work.
 ### 17.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
 
-- 17.1: Integrate OTEL Web Handler into the Framework
-- 17.2: Integrate OTEL into Service Startup
-- 17.3: Add Tracing Calls Inside Functions to Trace
-- 17.4: Kubernetes Support for Grafana, Prometheus, Tempo, Loki, and Promtail
+- 17.1: Integrate OTEL into the Project
 
 ### 18.0 - Review Service Project
 Review service project and get it running
