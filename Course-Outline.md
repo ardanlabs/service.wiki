@@ -140,8 +140,10 @@ We implement the User domain inside the App, Business, and Storage layers.
 We add docker and unit testing support for writing tests against a real database and write the actual user package tests.
 
 - 15.1: Starting and Stopping Containers
-- 15.2: Write User Business Test
-- 15.3: Write User API Tests
+- 15.2: Database Testing Support
+- 15.3: Unit and API Testing Support
+- 15.4: Write User Business Test
+- 15.5: Write User API Tests
 
 ### 16.0 - Transactions
 We talk about how to add transactions to the system that will allow for cross domain transactions.
