@@ -145,12 +145,10 @@ We add docker and unit testing support for writing tests against a real database
 - 15.4: Write User Business Test
 - 15.5: Write User API Tests
 
-### 16.0 - Transactions
-We talk about how to add transactions to the system that will allow for cross domain transactions.
-- 16.1: Design Philosophies, Policies, and Guidelines
-- 16.2: Transaction Interfaces and Support
-- 16.3: Transaction Middleware
-- 16.4: Storage, Business, and Application Integration
+### 16.0 - Delegate and Transactions
+We talk about how the delegate and transaction systems work.
+- 16.1: Delegate System
+- 16.2: Transaction System
 
 ### 17.0 - Observability
 We add tracing to the project by integrating Open Telemetry and Zipkin.
