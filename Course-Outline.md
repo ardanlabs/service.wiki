@@ -158,5 +158,4 @@ We add tracing to the project by integrating Open Telemetry and Zipkin.
 ### 18.0 - Review Service Project
 Review service project and get it running
 
-- 18.1: Check For Dependcy Upgrades
-- 18.2: Rebuild and Run the Project
+- 18.1: Check For Dependcy Upgrades, Rebuild, Run
