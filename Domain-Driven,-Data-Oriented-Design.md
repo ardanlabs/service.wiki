@@ -102,7 +102,7 @@ Figure 1 shares a global representation of the different layers and domains the 
 
 ### Data Oriented Design
 
-_"Data dominates. If you've chosen the right data structures and organized things well, the algorithms will almost always be self-evident. Data structures, not algorithms, are central to programming." - Rob Pike_
+* _"Data dominates. If you've chosen the right data structures and organized things well, the algorithms will almost always be self-evident. Data structures, not algorithms, are central to programming." - Rob Pike_
 
 Design Philosophy
 
