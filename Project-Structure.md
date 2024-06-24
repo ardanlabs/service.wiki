@@ -6,6 +6,7 @@ Here are the five outermost layers of the project.
 
 ```
 Project/  
+  |-- api/  
   |-- app/  
   |-- business/  
   |-- foundation/  
@@ -17,15 +18,22 @@ The name chosen for each layer is important because you want the visualization o
 
 Here is a brief description of the outermost layers, their purpose, and what code is contained in them.
 
+#### Api Layer
+
+The api layer is responsible for code that directly helps with the startup, shutdown, and transport concerns of the project. It contains the entry point for all the applications being developed which can be services, frontends, and cli tooling. The api layer is also responsible for code related to the transport being used. For service that is HTTP. The code associated with the app layer should be constrained to the following things:
+
+* Clean startup and shutdown of the application.
+* Receive and validate external input via a unique set of App layer data models.
+
 #### App Layer
 
-The app layer is responsible for code that directly helps with the application concerns of the project. It contains the entry point for all the applications being developed which can be services, frontends, and cli tooling. The code associated with the app layer should be constrained to the following things:
+The app layer is responsible for code that directly helps with the application concerns of the project. It defines the external API based on a set of handlers using proper data models and not transport related types. It provides support for encoding and validation the api layer will use. The code associated with the app layer should be constrained to the following things:
 
-Clean startup and shutdown of the application.
-Receive and validate external input via a unique set of data models.
-Call into the business layer to process the input.
-Return errors to the business layer for processing.
-Send positive path responses back to the external caller.
+* Define the encoding of external data via a set of data models.
+* Provide support for external data validation.
+* Call into the business layer to process the input.
+* Return errors to the business layer for processing.
+* Send positive path responses back to the external caller.
 
 Layers can have layers, and in this project the app layer has three layers:
 
