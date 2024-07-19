@@ -159,3 +159,17 @@ We add tracing to the project by integrating Open Telemetry and Zipkin.
 Review service project and get it running
 
 - 18.1: Check For Dependcy Upgrades, Rebuild, Run
+
+---
+
+### Extra Curriculum
+
+### Modules
+A walkthrough of how the module ecosystem works. We talk about the engineering decisions you need to make as they relate to modules.
+
+- 1: Adding Dependencies   
+- 2: Module Mirrors  
+- 3: Checksum Database  
+- 4: Vendoring  
+- 5: MVS Algorithm  
+- 6: Upgrading Dependencies  
