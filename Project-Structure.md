@@ -20,7 +20,7 @@ Here is a brief description of the outermost layers, their purpose, and what cod
 
 #### Api Layer
 
-The api layer is responsible for code that directly helps with the startup, shutdown, and transport concerns of the project. It contains the entry point for all the applications being developed which can be services, frontends, and cli tooling. The api layer is also responsible for code related to the transport being used. For service that is HTTP. The code associated with the app layer should be constrained to the following things:
+The api layer is responsible for code that directly helps with the startup, shutdown, and transport concerns of the project. It contains the entry point for all the applications being developed which can be services, frontends, and cli tooling. The api layer is also responsible for code related to the transport being used. For service that is HTTP. The code associated with the api layer should be constrained to the following things:
 
 * Clean startup and shutdown of the application.
 * Receive and validate external input via a unique set of App layer data models.
