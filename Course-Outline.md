@@ -6,6 +6,20 @@ _For further class information, please see the [class schedule](https://www.even
 
 ---
 
+### Ultimate Software Design v2.0 Video Class
+
+Here are the two places you can go to see the code for the class.
+
+This tag is the code when we filmed the class. You can see what the project looked like at the time of filming.
+
+  https://github.com/ardanlabs/service/tree/service6
+
+This is the repo you can follow along with the class.
+
+  https://github.com/ardanlabs/service6-video
+
+---
+
 ### Design Philosophy, Review, and Culture
 
 This class tries to teach to these core design philosophies, review practices, and culture.
