@@ -1,6 +1,18 @@
-This course teaches you how to build production-level services in Go, leveraging the power of a Domain Driven, Data Oriented Archiecture deployed in Kubernetes. From the beginning of the course, you will pair-program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a production-ready Go service.
+"As a program evolves and acquires more features, it becomes complicated, with subtle dependencies
+between components. Over time, complexity accumulates, and it becomes harder and harder for programmers to keep
+all the relevant factors in their minds as they modify the system. This slows down development and leads to bugs, which
+slow development even more and add to its cost. Complexity increases inevitably over the life of any program. The larger
+the program, and the more people that work on it, the more difficult it is to manage complexity." - John Ousterhout
 
-With each new feature that is added to the service, you will learn how to deploy and manage the Kubernetes environment used to run the service. Throughout the class, the code being worked on is pushed to a repository for personal access and review.
+This class teaches you how to engineer production-level software in Go leveraging the power of a domain-driven, data-
+oriented architecture that can run in Kubernetes. From the beginning, you will pair-program with the instructor as he
+walks through the design philosophies and guidelines for engineering software in Go. With each new feature added to the
+project, you will learn how to think about, read, maintain, manage, and debug code. The core of this class is to teach you
+how to handle and reduce the spread of complexity in the systems you are building.
+
+If one of your biggest challenges is maintaining consistent coding standards across your codebase, maybe because team members
+have different levels of Go experience and are coming from different programming backgrounds, this course is for you. You
+will learn a set of idiomatic coding standards that everyone can adopt and apply to your existing projects.
 
 _For further class information, please see the [class schedule](https://www.eventbrite.com/o/ardan-labs-7092394651) or review the [self-study](https://www.ardanlabs.com/training/individual-on-demand) options_
 
