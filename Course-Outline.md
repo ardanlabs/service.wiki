@@ -6,7 +6,7 @@ _For further class information, please see the [class schedule](https://www.even
 
 ---
 
-### Ultimate Software Design v2.0 Video Class
+### Ultimate Go: Software Design and Engineering v2.0 Video Class
 
 Here are the two places you can go to see the code for the class.
 
