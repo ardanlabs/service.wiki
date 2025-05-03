@@ -161,6 +161,7 @@ We implement the User domain inside the App, Business, and Storage layers.
 - 14.2: User Storage Domain Support
 - 14.3: User App Domain Support
 - 14.4: User API Domain Support
+- 14.5: Audit Business Plugins
 
 ### 15.0 - Testing
 We add docker and unit testing support for writing tests against a real database and write the actual user package tests.
